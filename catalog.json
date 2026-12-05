@@ -529,5 +529,50 @@
     "pages": 305,
     "category": "逻辑 · 形式方法 · 理论计算机",
     "batch": "Books4"
+  },
+  {
+    "file": "Computer-Architecture-Quantitative-Tutorial.html",
+    "title": "Computer Architecture",
+    "subtitle": "A Quantitative Approach · Seventh Edition",
+    "author": "John L. Hennessy & David A. Patterson",
+    "pages": 1563,
+    "category": "系统 · 数据 · 网络",
+    "batch": "Books5"
+  },
+  {
+    "file": "Digital-Design-RISC-V-Tutorial.html",
+    "title": "Digital Design and Computer Architecture",
+    "subtitle": "RISC-V Edition",
+    "author": "Sarah L. Harris & David Money Harris",
+    "pages": 733,
+    "category": "系统 · 数据 · 网络",
+    "batch": "Books5"
+  },
+  {
+    "file": "RISC-V-SoC-Design-Tutorial.html",
+    "title": "RISC-V System-on-Chip Design",
+    "subtitle": "From transistors to operating systems",
+    "author": "David Harris, James Stine, Rose Thompson & Sarah Harris",
+    "pages": 1115,
+    "category": "系统 · 数据 · 网络",
+    "batch": "Books5"
+  },
+  {
+    "file": "Security-Engineering-Tutorial.html",
+    "title": "Security Engineering",
+    "subtitle": "A Guide to Building Dependable Distributed Systems · Third Edition",
+    "author": "Ross Anderson",
+    "pages": 1212,
+    "category": "安全 · 二进制 · 逆向",
+    "batch": "Books5"
+  },
+  {
+    "file": "Dream-Machine-Tutorial.html",
+    "title": "The Dream Machine",
+    "subtitle": "J.C.R. Licklider and the Revolution That Made Computing Personal",
+    "author": "M. Mitchell Waldrop",
+    "pages": 929,
+    "category": "系统 · 数据 · 网络",
+    "batch": "Books5"
   }
 ]

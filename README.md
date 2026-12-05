@@ -2,7 +2,7 @@
 
 私人阅读库：把技术书拆成**可读、可查、可自测**的中文单页教程。
 
-- **59 本**书 · **约 30,637 页**原书
+- **64 本**书 · **约 36,189 页**原书
 - 每个教程是一个独立 HTML 文件，MathJax 已内联，**断网可读**
 - 每本含：主线讲解、关键定义/定理/算法、例子、速查表、常见坑
 - 数学/理论书含定理盒与公式；系统/编程书含命令、代码与故障案例
@@ -86,10 +86,14 @@
 | 教程 | 作者 | 页数 | 打开 |
 |---|---|---:|---|
 | Absolute FreeBSD：The Complete Guide to FreeBSD | Michael W. Lucas | 708 | [HTML](books/Absolute-FreeBSD-Tutorial.html) |
+| Computer Architecture：A Quantitative Approach · Seventh Edition | John L. Hennessy & David A. Patterson | 1563 | [HTML](books/Computer-Architecture-Quantitative-Tutorial.html) |
 | Designing Data-Intensive Applications：The Big Ideas Behind Reliable, Scalable, and Maintainable Systems | Martin Kleppmann & Chris Riccomini | 673 | [HTML](books/Designing-Data-Intensive-Applications-Tutorial.html) |
+| Digital Design and Computer Architecture：RISC-V Edition | Sarah L. Harris & David Money Harris | 733 | [HTML](books/Digital-Design-RISC-V-Tutorial.html) |
 | Linux+ and LPIC-1 Guide to Linux Certification | Jason Eckert | 786 | [HTML](books/Linux-LPIC1-Tutorial.html) |
+| RISC-V System-on-Chip Design：From transistors to operating systems | David Harris, James Stine, Rose Thompson & Sarah Harris | 1115 | [HTML](books/RISC-V-SoC-Design-Tutorial.html) |
 | Systems Performance：Enterprise and the Cloud | Brendan Gregg | 929 | [HTML](books/Systems-Performance-Tutorial.html) |
 | The Book of PF：A No-Nonsense Guide to the OpenBSD Firewall | Peter N. M. Hansteen | 266 | [HTML](books/Book-of-PF-Tutorial.html) |
+| The Dream Machine：J.C.R. Licklider and the Revolution That Made Computing Personal | M. Mitchell Waldrop | 929 | [HTML](books/Dream-Machine-Tutorial.html) |
 | The Little Book of Semaphores：Classic Synchronization Problems in Python | Allen B. Downey | 291 | [HTML](books/Little-Book-of-Semaphores-Tutorial.html) |
 | xv6: A Simple, Unix-like Teaching Operating System：Processes, Memory, File Systems and System Calls | Russ Cox, Frans Kaashoek & Robert Morris | 116 | [HTML](books/xv6-Tutorial.html) |
 
@@ -100,6 +104,7 @@
 | Black Hat Python：Python Programming for Hackers and Pentesters | Justin Seitz & Tim Arnold | 217 | [HTML](books/Black-Hat-Python-Tutorial.html) |
 | Practical Binary Analysis：Build Your Own Linux Tools for Binary Instrumentation, Analysis, and Disassembly | Dennis Andriesse | 460 | [HTML](books/Practical-Binary-Analysis-Tutorial.html) |
 | Practical Reverse Engineering：x86, x64, ARM, Windows Kernel, Reversing Tools, and Obfuscation | Bruce Dang, Alexandre Gazet & Elias Bachaalany | 383 | [HTML](books/Practical-Reverse-Engineering-Tutorial.html) |
+| Security Engineering：A Guide to Building Dependable Distributed Systems · Third Edition | Ross Anderson | 1212 | [HTML](books/Security-Engineering-Tutorial.html) |
 | The Car Hacker’s Handbook：A Guide for the Penetration Tester | Craig Smith | 306 | [HTML](books/Car-Hackers-Handbook-Tutorial.html) |
 
 ### 数值计算 · 工程
@@ -141,7 +146,7 @@
 - 直接双击 HTML 即可；侧栏目录、搜索、暗色模式、字号、证明折叠都在页面内。
 - 顶部有「‹ 书库 ›」：上一本 / 返回索引 / 下一本；关闭页面再打开会回到上次阅读位置。
 - 每节标题右侧的 ☆ 收藏该节（侧栏显示 ★）；选中正文可高亮，点击高亮即可移除。两者都只存在本机浏览器里。
-- 每本都是单文件，约 2.3 MB；59 本合计约 135 MB。
+- 每本都是单文件，约 2.3 MB；64 本合计约 146 MB。
 - 原书 PDF 不在此仓库中；这里只保存学习版教程。
 - `books/Index-Books1.html`、`books/Index-Books2.html` 是两批生成时的原始索引。
 

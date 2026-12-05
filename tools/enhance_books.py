@@ -385,6 +385,10 @@ def enhance(path: Path, nav_html: str) -> bool:
     # on la normalise tout de suite pour rester idempotent en une passe.
     text = re.sub(re.escape(NAV_END) + r"\n{2,}", NAV_END + "\n", text)
     text = text.replace("</body>", "\n" + PROGRESS + "\n</body>", 1)
+    # Même normalisation pour le style et le script, sinon un fichier
+    # fraîchement construit n'est stable qu'après deux passages.
+    text = re.sub(r"\n{2,}" + re.escape(STYLE_START), "\n" + STYLE_START, text, count=1)
+    text = re.sub(r"\n{2,}" + re.escape(PROG_START), "\n" + PROG_START, text, count=1)
 
     if text == original:
         return False
