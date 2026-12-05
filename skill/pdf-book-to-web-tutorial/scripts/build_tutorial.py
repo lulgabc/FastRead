@@ -171,6 +171,7 @@ def main() -> None:
     ap.add_argument("--book-subtitle", default="副标题")
     ap.add_argument("--short-title", default="教程")
     ap.add_argument("--stats", default="")
+    ap.add_argument("--cover", default="", help="image de couverture (JPEG/PNG) à inliner")
     ap.add_argument("--foot-note", default="编号与原文一致")
     ap.add_argument("--crumb", default="导读")
     ap.add_argument("--footer-about", default="本页是基于原书的学习笔记与讲解。")
@@ -217,6 +218,18 @@ def main() -> None:
     for k, v in values.items():
         shell = shell.replace("{{" + k + "}}", v)
     shell = shell.replace("{{MATHJAX}}", get_mathjax(args.dev))
+
+    if args.cover:
+        import base64
+        cover = Path(args.cover)
+        if not cover.exists():
+            sys.exit(f"cover not found: {cover}")
+        b64 = base64.b64encode(cover.read_bytes()).decode("ascii")
+        mime = "image/png" if cover.suffix.lower() == ".png" else "image/jpeg"
+        img = (f'<img class="fr-cover" src="data:{mime};base64,{b64}" alt="封面" '
+               f'style="display:block;width:132px;max-width:100%;margin:2px 0 12px;'
+               f'border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.16)">')
+        shell = shell.replace('<div class="sb-head">', '<div class="sb-head">' + img, 1)
 
     leftovers = sorted(set(re.findall(r"\{\{[A-Z_]+\}\}", shell)))
     if leftovers:

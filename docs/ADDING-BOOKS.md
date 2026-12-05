@@ -176,6 +176,26 @@ python3 tools/build_index.py
 python3 tools/build_index.py --check
 ```
 
+### 2.6b 封面
+
+```bash
+# 自动查找（Open Library），只补缺失的
+python3 tools/fetch_covers.py --only New-Book-Tutorial.html
+
+# 把自己准备的封面放到 covers/<slug>.jpg，并写进 covers.json：
+# {"file":"New-Book-Tutorial.html","image":"covers/New-Book-Tutorial.jpg","source":"local"}
+
+python3 tools/apply_covers.py          # 以 data URI 内嵌进侧栏（离线可读）
+```
+
+转换时也可以直接指定：
+
+```bash
+python3 skill/pdf-book-to-web-tutorial/scripts/build_tutorial.py ... --cover covers/New-Book.jpg
+```
+
+索引页使用 `covers/<slug>.jpg` 缩略图；正文内嵌的是同一张图，所以单文件仍然离线可读。
+
 ### 2.7 提交
 
 ```bash

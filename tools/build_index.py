@@ -19,6 +19,10 @@ import catalog_lib  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 ROWS = catalog_lib.load_rows()
+COVERS = {}
+if (ROOT / "covers.json").exists():
+    COVERS = {r["file"]: r for r in json.load(open(ROOT / "covers.json", encoding="utf-8"))}
+
 PAPERS = []
 if (ROOT / "papers.json").exists():
     PAPERS = json.load(open(ROOT / "papers.json", encoding="utf-8"))
@@ -356,7 +360,9 @@ footer a{color:var(--teal);text-decoration:none}
 h2{font-size:21px;margin:38px 0 14px;border-bottom:1px solid var(--line);padding-bottom:8px;display:flex;justify-content:space-between;align-items:baseline}
 h2 small{font-family:ui-sans-serif,system-ui;font-size:11px;color:var(--muted);font-weight:400}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:13px}
-.card{display:block;background:var(--paper2);border:1px solid var(--line);border-radius:12px;padding:15px 17px;text-decoration:none;color:inherit;transition:.15s}
+.thumb{width:62px;flex:0 0 62px;border-radius:4px;box-shadow:0 3px 10px rgba(60,45,20,.18);align-self:flex-start}
+.cb{min-width:0;flex:1}
+.card{display:flex;gap:14px;background:var(--paper2);border:1px solid var(--line);border-radius:12px;padding:15px 17px;text-decoration:none;color:inherit;transition:.15s}
 .card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(60,45,20,.1);border-color:#c4b7a0}
 .t{font-weight:700;font-size:15.5px;line-height:1.4}
 .s{font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.5}
@@ -371,11 +377,14 @@ for cat in groups:
     cards = []
     for r in groups[cat]:
         sub = f'<div class="s">{r["subtitle"]}</div>' if r.get("subtitle") else ""
+        slug = r["file"].removesuffix("-Tutorial.html")
+        thumb = (f'<img class="thumb" src="../covers/{slug}.jpg" alt="" loading="lazy">'
+                 if (ROOT / "covers" / f"{slug}.jpg").exists() else "")
         cards.append(
             f'<a class="card" href="{r["file"]}" data-search="{r["title"]} {r.get("subtitle","")} {r["author"]} {cat}">'
-            f'<div class="t">{r["title"]}</div>{sub}'
+            f'{thumb}<div class="cb"><div class="t">{r["title"]}</div>{sub}'
             f'<div class="a">{r["author"]}</div>'
-            f'<div class="meta"><span>{r["pages"]} 页</span><span class="tag">离线 HTML</span></div></a>'
+            f'<div class="meta"><span>{r["pages"]} 页</span><span class="tag">离线 HTML</span></div></div></a>'
         )
     parts.append(
         f'<section class="cat" data-cat="{cat}"><h2>{cat}<small>{len(groups[cat])} 本</small></h2>'
@@ -507,3 +516,4 @@ print(f"wrote README.md, index.html (landing) and books/index.html "
 
 if not ARGS.skip_books:
     subprocess.run([sys.executable, str(ROOT / "tools" / "enhance_books.py")], check=True)
+    subprocess.run([sys.executable, str(ROOT / "tools" / "apply_covers.py")], check=True)

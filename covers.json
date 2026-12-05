@@ -1,0 +1,578 @@
+[
+  {
+    "file": "Absolute-FreeBSD-Tutorial.html",
+    "image": "covers/Absolute-FreeBSD.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/14421625-L.jpg",
+    "matched": "Absolute FreeBSD",
+    "width": 378,
+    "height": 500
+  },
+  {
+    "file": "Black-Hat-Python-Tutorial.html",
+    "image": "covers/Black-Hat-Python.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8513526-L.jpg",
+    "matched": "Black Hat Python",
+    "width": 386,
+    "height": 500
+  },
+  {
+    "file": "Book-of-PF-Tutorial.html",
+    "image": "covers/Book-of-PF.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8624575-L.jpg",
+    "matched": "The Book of PF",
+    "width": 378,
+    "height": 500
+  },
+  {
+    "file": "Border-Seeing-Thinking-Tutorial.html",
+    "image": "covers/Border-Seeing-Thinking.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "The Border Between Seeing and Thinking",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Brain-Abstracted-Tutorial.html",
+    "image": "covers/Brain-Abstracted.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8630956-L.jpg",
+    "matched": "The computational brain",
+    "width": 337,
+    "height": 500
+  },
+  {
+    "file": "Build-a-Large-Language-Model-Tutorial.html",
+    "image": "covers/Build-a-Large-Language-Model.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/15225524-L.jpg",
+    "matched": "Build a Large Language Model (from Scratch)",
+    "width": 239,
+    "height": 300
+  },
+  {
+    "file": "Car-Hackers-Handbook-Tutorial.html",
+    "image": "covers/Car-Hackers-Handbook.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/13340143-L.jpg",
+    "matched": "The Car Hacker's Handbook",
+    "width": 378,
+    "height": 500
+  },
+  {
+    "file": "Chicago-Price-Theory-Tutorial.html",
+    "image": "covers/Chicago-Price-Theory.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/1220957-L.jpg",
+    "matched": "Making Chicago price theory",
+    "width": 303,
+    "height": 500
+  },
+  {
+    "file": "Computable-Structure-Theory-Tutorial.html",
+    "image": "covers/Computable-Structure-Theory.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Computable Structure Theory",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Computer-Architecture-Quantitative-Tutorial.html",
+    "image": "covers/Computer-Architecture-Quantitative.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/6480750-L.jpg",
+    "matched": "Computer architecture",
+    "width": 384,
+    "height": 500
+  },
+  {
+    "file": "Concrete-Mathematics-Tutorial.html",
+    "image": "covers/Concrete-Mathematics.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/135182-L.jpg",
+    "matched": "Concrete mathematics",
+    "width": 384,
+    "height": 500
+  },
+  {
+    "file": "Decision-Procedures-Tutorial.html",
+    "image": "covers/Decision-Procedures.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8103618-L.jpg",
+    "matched": "Decision Procedures",
+    "width": 153,
+    "height": 231
+  },
+  {
+    "file": "Deep-Learning-with-PyTorch-Tutorial.html",
+    "image": "covers/Deep-Learning-with-PyTorch.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/13248023-L.jpg",
+    "matched": "Deep Learning with Pytorch",
+    "width": 399,
+    "height": 500
+  },
+  {
+    "file": "Deep-Learning-with-Python-Tutorial.html",
+    "image": "covers/Deep-Learning-with-Python.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8507718-L.jpg",
+    "matched": "Deep Learning with Python",
+    "width": 400,
+    "height": 500
+  },
+  {
+    "file": "Designing-Data-Intensive-Applications-Tutorial.html",
+    "image": "covers/Designing-Data-Intensive-Applications.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8434671-L.jpg",
+    "matched": "Designing Data-Intensive Applications",
+    "width": 381,
+    "height": 500
+  },
+  {
+    "file": "Digital-Design-RISC-V-Tutorial.html",
+    "image": "covers/Digital-Design-RISC-V.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/10140705-L.jpg",
+    "matched": "Digital Design and Computer Architecture",
+    "width": 406,
+    "height": 500
+  },
+  {
+    "file": "Discrete-Morse-Theory-Tutorial.html",
+    "image": "covers/Discrete-Morse-Theory.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Discrete Morse Theory",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Domain-Specific-SLMs-Tutorial.html",
+    "image": "covers/Domain-Specific-SLMs.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Domain-Specific Small Language Models",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Dream-Machine-Tutorial.html",
+    "image": "covers/Dream-Machine.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/402828-L.jpg",
+    "matched": "The Dream Machine",
+    "width": 326,
+    "height": 475
+  },
+  {
+    "file": "Fashion-Faith-Fantasy-Tutorial.html",
+    "image": "covers/Fashion-Faith-Fantasy.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8881692-L.jpg",
+    "matched": "Fashion, Faith, and Fantasy in the New Physics of the Universe",
+    "width": 330,
+    "height": 500
+  },
+  {
+    "file": "Financial-Mathematics-Tutorial.html",
+    "image": "covers/Financial-Mathematics.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/12412159-L.jpg",
+    "matched": "Financial Mathematics",
+    "width": 260,
+    "height": 400
+  },
+  {
+    "file": "Fly-by-Night-Physics-Tutorial.html",
+    "image": "covers/Fly-by-Night-Physics.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/13199775-L.jpg",
+    "matched": "Fly by Night Physics",
+    "width": 348,
+    "height": 500
+  },
+  {
+    "file": "Formal-Methods-Appetizer-Tutorial.html",
+    "image": "covers/Formal-Methods-Appetizer.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/9418364-L.jpg",
+    "matched": "Formal Methods in Computer Science",
+    "width": 331,
+    "height": 500
+  },
+  {
+    "file": "Formal-Reasoning-About-Programs-Tutorial.html",
+    "image": "covers/Formal-Reasoning-About-Programs.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Formal Reasoning About Programs",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Fourier-Analysis-Tutorial.html",
+    "image": "covers/Fourier-Analysis.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/9374932-L.jpg",
+    "matched": "Digital Fourier Analysis",
+    "width": 333,
+    "height": 500
+  },
+  {
+    "file": "Game-Theory-Tutorial.html",
+    "image": "covers/Game-Theory.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "An Introductory Course on Mathematical Game Theory and Applications",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "General-Relativity-Tutorial.html",
+    "image": "covers/General-Relativity.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "General Relativity for the Gifted Amateur",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Grokking-AI-Algorithms-Tutorial.html",
+    "image": "covers/Grokking-AI-Algorithms.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Grokking AI Algorithms",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Group-Theory-Zee-Tutorial.html",
+    "image": "covers/Group-Theory-Zee.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Group Theory in a Nutshell for Physicists",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Handbook-of-Satisfiability-Tutorial.html",
+    "image": "covers/Handbook-of-Satisfiability.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/7865197-L.jpg",
+    "matched": "Handbook of Satisfiability\r\n            \r\n                Frontiers in Artificial Intelligence and Applications",
+    "width": 267,
+    "height": 400
+  },
+  {
+    "file": "Human-Action-Tutorial.html",
+    "image": "covers/Human-Action.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/5287720-L.jpg",
+    "matched": "Human Action",
+    "width": 128,
+    "height": 193
+  },
+  {
+    "file": "Integer-Programming-Tutorial.html",
+    "image": "covers/Integer-Programming.jpg",
+    "source": "Open Library",
+    "source_url": "",
+    "matched": "",
+    "width": 296,
+    "height": 475
+  },
+  {
+    "file": "Invitation-to-Mathematical-Logic-Tutorial.html",
+    "image": "covers/Invitation-to-Mathematical-Logic.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "An Invitation to Mathematical Logic",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Linear-Algebra-Golan-Tutorial.html",
+    "image": "covers/Linear-Algebra-Golan.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/1496652-L.jpg",
+    "matched": "Foundations of linear algebra",
+    "width": 333,
+    "height": 500
+  },
+  {
+    "file": "Linear-Algebra-Vision-Robotics-ML-Tutorial.html",
+    "image": "covers/Linear-Algebra-Vision-Robotics-ML.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Linear Algebra for Computer Vision, Robotics, and Machine Learning",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Linear-Convex-Optimization-Tutorial.html",
+    "image": "covers/Linear-Convex-Optimization.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/1499140-L.jpg",
+    "matched": "Totally convex functions for fixed points computation and infinite dimensional optimization",
+    "width": 317,
+    "height": 500
+  },
+  {
+    "file": "Linux-LPIC1-Tutorial.html",
+    "image": "covers/Linux-LPIC1.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/10447069-L.jpg",
+    "matched": "Linux+ and LPIC-1 Guide to Linux Certification",
+    "width": 403,
+    "height": 500
+  },
+  {
+    "file": "Little-Book-of-Semaphores-Tutorial.html",
+    "image": "covers/Little-Book-of-Semaphores.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8688806-L.jpg",
+    "matched": "The little book of semaphores",
+    "width": 420,
+    "height": 420
+  },
+  {
+    "file": "Logic-Without-Gaps-or-Gluts-Tutorial.html",
+    "image": "covers/Logic-Without-Gaps-or-Gluts.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/13463638-L.jpg",
+    "matched": "Logic Without Gaps or Gluts",
+    "width": 420,
+    "height": 420
+  },
+  {
+    "file": "Logic-for-Programmers-Tutorial.html",
+    "image": "covers/Logic-for-Programmers.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/1275178-L.jpg",
+    "matched": "Logic and structured design for computer programmers",
+    "width": 364,
+    "height": 475
+  },
+  {
+    "file": "Logic-in-Computer-Science-Tutorial.html",
+    "image": "covers/Logic-in-Computer-Science.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8689118-L.jpg",
+    "matched": "Logic in Computer Science",
+    "width": 333,
+    "height": 500
+  },
+  {
+    "file": "Mathematical-Logic-Ebbinghaus-Tutorial.html",
+    "image": "covers/Mathematical-Logic-Ebbinghaus.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8691981-L.jpg",
+    "matched": "Mathematical logic",
+    "width": 328,
+    "height": 500
+  },
+  {
+    "file": "Model-Checking-Tutorial.html",
+    "image": "covers/Model-Checking.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8126135-L.jpg",
+    "matched": "Principles of model checking",
+    "width": 400,
+    "height": 500
+  },
+  {
+    "file": "Modern-Classical-Physics-Tutorial.html",
+    "image": "covers/Modern-Classical-Physics.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8062488-L.jpg",
+    "matched": "Modern classical physics optics, fluids, plasmas, elasticity, relativity, and statistical physics",
+    "width": 400,
+    "height": 500
+  },
+  {
+    "file": "Numerical-Methods-for-Engineers-Tutorial.html",
+    "image": "covers/Numerical-Methods-for-Engineers.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/63301-L.jpg",
+    "matched": "Numerical methods for engineers",
+    "width": 420,
+    "height": 464
+  },
+  {
+    "file": "Optimal-Transport-Tutorial.html",
+    "image": "covers/Optimal-Transport.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8702807-L.jpg",
+    "matched": "Optimal transport",
+    "width": 331,
+    "height": 500
+  },
+  {
+    "file": "Portfolio-Theory-Arbitrage-Tutorial.html",
+    "image": "covers/Portfolio-Theory-Arbitrage.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/13616281-L.jpg",
+    "matched": "Portfolio Theory and Arbitrage",
+    "width": 357,
+    "height": 500
+  },
+  {
+    "file": "Practical-Binary-Analysis-Tutorial.html",
+    "image": "covers/Practical-Binary-Analysis.jpg",
+    "source": "Open Library",
+    "source_url": "",
+    "matched": "",
+    "width": 378,
+    "height": 500
+  },
+  {
+    "file": "Practical-Reverse-Engineering-Tutorial.html",
+    "image": "covers/Practical-Reverse-Engineering.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/10637382-L.jpg",
+    "matched": "Practical Reverse Engineering",
+    "width": 398,
+    "height": 500
+  },
+  {
+    "file": "Probability-and-Computing-Tutorial.html",
+    "image": "covers/Probability-and-Computing.jpg",
+    "source": "Open Library",
+    "source_url": "",
+    "matched": "",
+    "width": 180,
+    "height": 259
+  },
+  {
+    "file": "RISC-V-SoC-Design-Tutorial.html",
+    "image": "covers/RISC-V-SoC-Design.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "RISC-V System-on-Chip Design",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Renormalization-Group-Tutorial.html",
+    "image": "covers/Renormalization-Group.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "The Renormalization Group and Condensed Matter Physics",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Security-Engineering-Tutorial.html",
+    "image": "covers/Security-Engineering.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/4970809-L.jpg",
+    "matched": "Security Engineering",
+    "width": 128,
+    "height": 161
+  },
+  {
+    "file": "Smirnov-Vol-1-Tutorial.html",
+    "image": "covers/Smirnov-Vol-1.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "A Course of Higher Mathematics, Vol. 1",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Smirnov-Vol-2-Tutorial.html",
+    "image": "covers/Smirnov-Vol-2.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "A Course of Higher Mathematics, Vol. 2",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Smirnov-Vol-3-1-Tutorial.html",
+    "image": "covers/Smirnov-Vol-3-1.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "A Course of Higher Mathematics, Vol. 3-1",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Stochastic-Filtering-Tutorial.html",
+    "image": "covers/Stochastic-Filtering.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8652328-L.jpg",
+    "matched": "Fundamentals of stochastic filtering",
+    "width": 314,
+    "height": 500
+  },
+  {
+    "file": "Symmetry-Shape-Space-Tutorial.html",
+    "image": "covers/Symmetry-Shape-Space.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/5418421-L.jpg",
+    "matched": "Symmetry, shape, and space",
+    "width": 128,
+    "height": 168
+  },
+  {
+    "file": "Systems-Performance-Tutorial.html",
+    "image": "covers/Systems-Performance.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/13193421-L.jpg",
+    "matched": "Systems Performance",
+    "width": 383,
+    "height": 500
+  },
+  {
+    "file": "Thermal-Physics-Tutorial.html",
+    "image": "covers/Thermal-Physics.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/134641-L.jpg",
+    "matched": "An Introduction to Thermal Physics",
+    "width": 389,
+    "height": 475
+  },
+  {
+    "file": "Turing-Collected-Works-Tutorial.html",
+    "image": "covers/Turing-Collected-Works.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/1234581-L.jpg",
+    "matched": "Collected Works of A.M. Turing",
+    "width": 350,
+    "height": 500
+  },
+  {
+    "file": "Turing-Morphogenesis-Tutorial.html",
+    "image": "covers/Turing-Morphogenesis.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Collected Works of Alan M. Turing, Vol. 3: Morphogenesis",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Why-Machines-Learn-Tutorial.html",
+    "image": "covers/Why-Machines-Learn.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/15139089-L.jpg",
+    "matched": "Why Machines Learn",
+    "width": 331,
+    "height": 500
+  },
+  {
+    "file": "xv6-Tutorial.html",
+    "image": "covers/xv6.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "xv6: A Simple, Unix-like Teaching Operating System",
+    "width": 420,
+    "height": 600
+  }
+]
