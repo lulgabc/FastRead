@@ -22,6 +22,7 @@ ORDER = [
     "数值计算 · 工程",
     "认知科学 · 哲学",
     "经济学",
+    "创新 · 思维",
 ]
 
 REQUIRED = ("file", "title", "author", "pages", "category")

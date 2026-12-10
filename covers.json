@@ -126,6 +126,15 @@
     "height": 500
   },
   {
+    "file": "Design-Patterns-Embedded-C-Tutorial.html",
+    "image": "covers/Design-Patterns-Embedded-C.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/7814392-L.jpg",
+    "matched": "Design Patterns for Embedded Systems in C",
+    "width": 328,
+    "height": 400
+  },
+  {
     "file": "Designing-Data-Intensive-Applications-Tutorial.html",
     "image": "covers/Designing-Data-Intensive-Applications.jpg",
     "source": "Open Library",
@@ -279,6 +288,24 @@
     "height": 193
   },
   {
+    "file": "Inside-the-Black-Box-Tutorial.html",
+    "image": "covers/Inside-the-Black-Box.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/6394593-L.jpg",
+    "matched": "Inside the black box",
+    "width": 375,
+    "height": 500
+  },
+  {
+    "file": "Inside-the-Box-Tutorial.html",
+    "image": "covers/Inside-the-Box.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/12132612-L.jpg",
+    "matched": "Inside the box",
+    "width": 307,
+    "height": 500
+  },
+  {
     "file": "Integer-Programming-Tutorial.html",
     "image": "covers/Integer-Programming.jpg",
     "source": "Open Library",
@@ -367,6 +394,15 @@
     "matched": "Logic in Computer Science",
     "width": 333,
     "height": 500
+  },
+  {
+    "file": "Logique-Arithmetique-Tutorial.html",
+    "image": "covers/Logique-Arithmetique.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/3099523-L.jpg",
+    "matched": "Logique arithmétique et techniques synchrones",
+    "width": 310,
+    "height": 475
   },
   {
     "file": "Mathematical-Logic-Ebbinghaus-Tutorial.html",
@@ -459,6 +495,15 @@
     "height": 600
   },
   {
+    "file": "Real-Time-Embedded-OS-Tutorial.html",
+    "image": "covers/Real-Time-Embedded-OS.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Real-Time Embedded Systems with Open-Source Operating Systems",
+    "width": 420,
+    "height": 600
+  },
+  {
     "file": "Renormalization-Group-Tutorial.html",
     "image": "covers/Renormalization-Group.jpg",
     "source": "generated",
@@ -466,6 +511,15 @@
     "matched": "The Renormalization Group and Condensed Matter Physics",
     "width": 420,
     "height": 600
+  },
+  {
+    "file": "Second-Course-Formal-Languages-Tutorial.html",
+    "image": "covers/Second-Course-Formal-Languages.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/9706501-L.jpg",
+    "matched": "A second course in formal languages and automata theory",
+    "width": 310,
+    "height": 500
   },
   {
     "file": "Security-Engineering-Tutorial.html",
@@ -528,6 +582,15 @@
     "source_url": "https://covers.openlibrary.org/b/id/13193421-L.jpg",
     "matched": "Systems Performance",
     "width": 383,
+    "height": 500
+  },
+  {
+    "file": "Theory-of-Computation-Kozen-Tutorial.html",
+    "image": "covers/Theory-of-Computation-Kozen.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/8665615-L.jpg",
+    "matched": "Introduction to the theory of computation",
+    "width": 344,
     "height": 500
   },
   {

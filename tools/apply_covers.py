@@ -30,7 +30,9 @@ def block(image: Path, alt: str = "封面") -> str:
 def apply(path: Path, image: Path) -> bool:
     text = path.read_text(encoding="utf-8")
     original = text
-    text = re.sub(r"\n?" + re.escape(START) + r".*?" + re.escape(END) + r"\n?", "",
+    # Ne pas absorber le saut de ligne qui suit : il appartient au bloc
+    # suivant (sb-kicker), sinon la seconde passe modifie encore le fichier.
+    text = re.sub(r"\n*" + re.escape(START) + r".*?" + re.escape(END), "",
                   text, flags=re.S)
     if '<div class="sb-head">' not in text:
         print(f"  ! sb-head introuvable : {path.name}")

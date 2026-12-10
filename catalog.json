@@ -574,5 +574,68 @@
     "pages": 929,
     "category": "系统 · 数据 · 网络",
     "batch": "Books5"
+  },
+  {
+    "file": "Second-Course-Formal-Languages-Tutorial.html",
+    "title": "A Second Course in Formal Languages and Automata Theory",
+    "subtitle": "Automata, words and logic",
+    "author": "Jeffrey Shallit",
+    "pages": 254,
+    "category": "逻辑 · 形式方法 · 理论计算机",
+    "batch": "Books6"
+  },
+  {
+    "file": "Design-Patterns-Embedded-C-Tutorial.html",
+    "title": "Design Patterns for Embedded Systems in C",
+    "subtitle": "Concurrency, state and hardware patterns in C",
+    "author": "Bruce Powel Douglass",
+    "pages": 471,
+    "category": "系统 · 数据 · 网络",
+    "batch": "Books6"
+  },
+  {
+    "file": "Inside-the-Black-Box-Tutorial.html",
+    "title": "Inside the Black Box",
+    "subtitle": "A Simple Guide to Systematic Investing · Third Edition",
+    "author": "Rishi K. Narang",
+    "pages": 365,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books6"
+  },
+  {
+    "file": "Inside-the-Box-Tutorial.html",
+    "title": "Inside the Box",
+    "subtitle": "A Proven System of Creativity for Breakthrough Results",
+    "author": "Drew Boyd & Jacob Goldenberg",
+    "pages": 283,
+    "category": "创新 · 思维",
+    "batch": "Books6"
+  },
+  {
+    "file": "Logique-Arithmetique-Tutorial.html",
+    "title": "Logique arithmétique",
+    "subtitle": "L’arithmétisation de la logique",
+    "author": "Yvon Gauthier",
+    "pages": 216,
+    "category": "逻辑 · 形式方法 · 理论计算机",
+    "batch": "Books6"
+  },
+  {
+    "file": "Real-Time-Embedded-OS-Tutorial.html",
+    "title": "Real-Time Embedded Systems with Open-Source Operating Systems",
+    "subtitle": "Second Edition",
+    "author": "Ivan Cibrario Bertolotti",
+    "pages": 478,
+    "category": "系统 · 数据 · 网络",
+    "batch": "Books6"
+  },
+  {
+    "file": "Theory-of-Computation-Kozen-Tutorial.html",
+    "title": "Theory of Computation",
+    "subtitle": "Automata, computability and complexity",
+    "author": "Dexter C. Kozen",
+    "pages": 420,
+    "category": "逻辑 · 形式方法 · 理论计算机",
+    "batch": "Books6"
   }
 ]

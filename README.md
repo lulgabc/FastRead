@@ -2,7 +2,7 @@
 
 私人阅读库：把技术书拆成**可读、可查、可自测**的中文单页教程。
 
-- **64 本**书 · **约 36,189 页**原书
+- **71 本**书 · **约 38,676 页**原书
 - 每个教程是一个独立 HTML 文件，MathJax 已内联，**断网可读**
 - 每本含：主线讲解、关键定义/定理/算法、例子、速查表、常见坑
 - 数学/理论书含定理盒与公式；系统/编程书含命令、代码与故障案例
@@ -48,6 +48,7 @@
 | An Introductory Course on Mathematical Game Theory and Applications | Julio González-Díaz, Ignacio García-Jurado & M. Gloria Fiestras-Janeiro | 432 | [HTML](books/Game-Theory-Tutorial.html) |
 | Financial Mathematics：A Comprehensive Treatment | Giuseppe Campolieti & Roman N. Makarov | 826 | [HTML](books/Financial-Mathematics-Tutorial.html) |
 | Fundamentals of Stochastic Filtering | Alan Bain & Dan Crisan | 395 | [HTML](books/Stochastic-Filtering-Tutorial.html) |
+| Inside the Black Box：A Simple Guide to Systematic Investing · Third Edition | Rishi K. Narang | 365 | [HTML](books/Inside-the-Black-Box-Tutorial.html) |
 | Integer Programming：Models, Algorithms and Applications | Laurence A. Wolsey | 360 | [HTML](books/Integer-Programming-Tutorial.html) |
 | Linear and Convex Optimization | Michael H. Veatch | 387 | [HTML](books/Linear-Convex-Optimization-Tutorial.html) |
 | Portfolio Theory and Arbitrage：A Course in Mathematical Finance | Ioannis Karatzas & Constantinos Kardaras | 328 | [HTML](books/Portfolio-Theory-Arbitrage-Tutorial.html) |
@@ -57,6 +58,7 @@
 
 | 教程 | 作者 | 页数 | 打开 |
 |---|---|---:|---|
+| A Second Course in Formal Languages and Automata Theory：Automata, words and logic | Jeffrey Shallit | 254 | [HTML](books/Second-Course-Formal-Languages-Tutorial.html) |
 | An Invitation to Mathematical Logic：A first course in model theory, computability and proof theory | David Marker | 359 | [HTML](books/Invitation-to-Mathematical-Logic-Tutorial.html) |
 | Collected Works of A. M. Turing | A. M. Turing | 307 | [HTML](books/Turing-Collected-Works-Tutorial.html) |
 | Computable Structure Theory：Computability, definability and algebraic structures | Rod Downey | 553 | [HTML](books/Computable-Structure-Theory-Tutorial.html) |
@@ -67,8 +69,10 @@
 | Logic for Programmers：Practical Logic for Working Developers | Hillel Wayne | 150 | [HTML](books/Logic-for-Programmers-Tutorial.html) |
 | Logic in Computer Science：Modelling and Reasoning about Systems | Michael Huth & Mark Ryan | 556 | [HTML](books/Logic-in-Computer-Science-Tutorial.html) |
 | Logic Without Gaps or Gluts：How to Solve the Paradoxes Without Sacrificing Classical Logic | Ben Burgis | 193 | [HTML](books/Logic-Without-Gaps-or-Gluts-Tutorial.html) |
+| Logique arithmétique：L’arithmétisation de la logique | Yvon Gauthier | 216 | [HTML](books/Logique-Arithmetique-Tutorial.html) |
 | Mathematical Logic：A graduate introduction to model theory, proof theory, recursion and set theory | Heinz-Dieter Ebbinghaus, Jörg Flum & Wolfgang Thomas | 305 | [HTML](books/Mathematical-Logic-Ebbinghaus-Tutorial.html) |
 | Principles of Model Checking | Christel Baier & Joost-Pieter Katoen | 994 | [HTML](books/Model-Checking-Tutorial.html) |
+| Theory of Computation：Automata, computability and complexity | Dexter C. Kozen | 420 | [HTML](books/Theory-of-Computation-Kozen-Tutorial.html) |
 
 ### 机器学习 · 语言模型
 
@@ -87,9 +91,11 @@
 |---|---|---:|---|
 | Absolute FreeBSD：The Complete Guide to FreeBSD | Michael W. Lucas | 708 | [HTML](books/Absolute-FreeBSD-Tutorial.html) |
 | Computer Architecture：A Quantitative Approach · Seventh Edition | John L. Hennessy & David A. Patterson | 1563 | [HTML](books/Computer-Architecture-Quantitative-Tutorial.html) |
+| Design Patterns for Embedded Systems in C：Concurrency, state and hardware patterns in C | Bruce Powel Douglass | 471 | [HTML](books/Design-Patterns-Embedded-C-Tutorial.html) |
 | Designing Data-Intensive Applications：The Big Ideas Behind Reliable, Scalable, and Maintainable Systems | Martin Kleppmann & Chris Riccomini | 673 | [HTML](books/Designing-Data-Intensive-Applications-Tutorial.html) |
 | Digital Design and Computer Architecture：RISC-V Edition | Sarah L. Harris & David Money Harris | 733 | [HTML](books/Digital-Design-RISC-V-Tutorial.html) |
 | Linux+ and LPIC-1 Guide to Linux Certification | Jason Eckert | 786 | [HTML](books/Linux-LPIC1-Tutorial.html) |
+| Real-Time Embedded Systems with Open-Source Operating Systems：Second Edition | Ivan Cibrario Bertolotti | 478 | [HTML](books/Real-Time-Embedded-OS-Tutorial.html) |
 | RISC-V System-on-Chip Design：From transistors to operating systems | David Harris, James Stine, Rose Thompson & Sarah Harris | 1115 | [HTML](books/RISC-V-SoC-Design-Tutorial.html) |
 | Systems Performance：Enterprise and the Cloud | Brendan Gregg | 929 | [HTML](books/Systems-Performance-Tutorial.html) |
 | The Book of PF：A No-Nonsense Guide to the OpenBSD Firewall | Peter N. M. Hansteen | 266 | [HTML](books/Book-of-PF-Tutorial.html) |
@@ -127,6 +133,12 @@
 | Chicago Price Theory | Sonia Jaffe, Robert Minton, Casey Mulligan & Kevin Murphy | 457 | [HTML](books/Chicago-Price-Theory-Tutorial.html) |
 | Human Action：A Treatise on Economics | Ludwig von Mises | 930 | [HTML](books/Human-Action-Tutorial.html) |
 
+### 创新 · 思维
+
+| 教程 | 作者 | 页数 | 打开 |
+|---|---|---:|---|
+| Inside the Box：A Proven System of Creativity for Breakthrough Results | Drew Boyd & Jacob Goldenberg | 283 | [HTML](books/Inside-the-Box-Tutorial.html) |
+
 ## 论文索引
 
 | 论文 | 作者 | 会议/年份 | 打开 |
@@ -146,7 +158,7 @@
 - 直接双击 HTML 即可；侧栏目录、搜索、暗色模式、字号、证明折叠都在页面内。
 - 顶部有「‹ 书库 ›」：上一本 / 返回索引 / 下一本；关闭页面再打开会回到上次阅读位置。
 - 每节标题右侧的 ☆ 收藏该节（侧栏显示 ★）；选中正文可高亮，点击高亮即可移除。两者都只存在本机浏览器里。
-- 每本都是单文件，约 2.3 MB；64 本合计约 149 MB。
+- 每本都是单文件，约 2.3 MB；71 本合计约 165 MB。
 - 原书 PDF 不在此仓库中；这里只保存学习版教程。
 - `books/Index-Books1.html`、`books/Index-Books2.html` 是两批生成时的原始索引。
 
