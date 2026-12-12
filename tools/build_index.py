@@ -486,7 +486,7 @@ scrollbar-width:thin;scrollbar-color:#c4b7a0 transparent}
 .tl.dragging{cursor:grabbing;scroll-snap-type:none}
 .tl::-webkit-scrollbar{height:8px}
 .tl::-webkit-scrollbar-thumb{background:#d8cdb9;border-radius:4px}
-.tl-card{flex:0 0 158px;scroll-snap-align:start;background:var(--paper2);border:1px solid var(--line);
+.tl-card{flex:0 0 158px;cursor:pointer;scroll-snap-align:start;background:var(--paper2);border:1px solid var(--line);
 border-radius:11px;text-decoration:none;color:inherit;transition:.15s;overflow:hidden}
 .tl-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(60,45,20,.14);border-color:#c4b7a0}
 .tl-cover{aspect-ratio:3/4;background:var(--paper3);overflow:hidden}
@@ -502,6 +502,10 @@ display:flex;flex-direction:column;justify-content:space-between}
 .tl-cap time{font-family:ui-sans-serif,system-ui;font-size:10px;color:var(--muted);letter-spacing:.03em}
 .tl-title{font-size:12.5px;font-weight:600;line-height:1.35;margin-top:3px;display:-webkit-box;
 -webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tl-go{display:block;margin-top:5px;font-family:ui-sans-serif,system-ui;font-size:10.5px;
+color:var(--teal);opacity:0;transition:.15s}
+.tl-card:hover .tl-go{opacity:1}
+.tl-card:hover .tl-title{color:var(--teal)}
 .tree{margin-top:4px;border-left:1px solid var(--line);padding-left:20px}
 .tree-root{font-family:ui-sans-serif,system-ui;font-size:12.5px;color:var(--muted);
 margin:0 0 6px -20px;padding-left:20px;position:relative}
@@ -564,7 +568,8 @@ def tl_card(e):
                  f'<b>{short}</b><em>{esc(e["sub"])}</em></div>')
     return (f'<a class="tl-card" href="{href}" title="{title}">{media}'
             f'<div class="tl-cap"><time>{esc(e["date"])}</time>'
-            f'<div class="tl-title">{title}</div></div></a>')
+            f'<div class="tl-title">{title}</div>'
+            f'<span class="tl-go">阅读 →</span></div></a>')
 
 tl_cards = "".join(tl_card(e) for e in timeline)
 
@@ -613,20 +618,20 @@ HOME_JS = """
   if(!tl) return;
   var down=false, x0=0, l0=0, moved=false;
   tl.addEventListener('pointerdown', function(e){
+    if(e.pointerType && e.pointerType !== 'mouse') return;   // tactile : scroll natif
     down=true; moved=false; x0=e.clientX; l0=tl.scrollLeft; tl.classList.add('dragging');
-    try{ tl.setPointerCapture(e.pointerId); }catch(err){}
   });
-  tl.addEventListener('pointermove', function(e){
+  window.addEventListener('pointermove', function(e){
     if(!down) return;
-    if(Math.abs(e.clientX - x0) > 5) moved = true;
+    if(Math.abs(e.clientX - x0) > 5) moved=true;
     tl.scrollLeft = l0 - (e.clientX - x0);
+  });
+  window.addEventListener('pointerup', function(){
+    down=false; tl.classList.remove('dragging');
   });
   tl.addEventListener('click', function(e){
     if(moved){ e.preventDefault(); moved=false; }
   }, true);
-  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){
-    tl.addEventListener(ev, function(){ down=false; tl.classList.remove('dragging'); });
-  });
   var prev=document.getElementById('tlPrev'), next=document.getElementById('tlNext');
   if(prev) prev.addEventListener('click', function(){ tl.scrollBy({left:-440, behavior:'smooth'}); });
   if(next) next.addEventListener('click', function(){ tl.scrollBy({left:440, behavior:'smooth'}); });
