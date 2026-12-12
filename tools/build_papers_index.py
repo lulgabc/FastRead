@@ -52,6 +52,13 @@ display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hi
 footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);
 font-family:ui-sans-serif,system-ui;font-size:12px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 footer a{color:var(--teal);text-decoration:none}
+.gh{position:fixed;top:16px;right:18px;z-index:60;width:38px;height:38px;border-radius:50%;
+display:flex;align-items:center;justify-content:center;background:var(--paper2);border:1px solid var(--line);
+color:var(--ink2);text-decoration:none;box-shadow:0 4px 14px rgba(60,45,20,.08);transition:.15s}
+.gh:hover{background:var(--paper3);color:var(--ink);transform:translateY(-1px);border-color:#c4b7a0}
+@media(max-width:620px){.gh{top:10px;right:10px;width:34px;height:34px}}
+@media print{.gh{display:none}}
+
 @media(prefers-color-scheme:dark){
 body{--paper:#121417;--paper2:#191c21;--paper3:#20242b;--ink:#e9e3d6;--ink2:#c7c0b2;--muted:#9b9487;--line:#33383f}
 }
@@ -117,7 +124,7 @@ def main():
             else f"{min(years)}–{max(years)}") if years else "—"
     page = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FastRead · 论文索引</title><style>{CSS}</style></head><body><div class="wrap">
+<title>FastRead · 论文索引</title><style>{CSS}</style></head><body><a class="gh" href="https://github.com/lulgabc/FastRead" target="_blank" rel="noopener" aria-label="GitHub 项目" title="GitHub · lulgabc/FastRead"><svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a><div class="wrap">
 <div class="kicker">FASTREAD · PAPER NOTES</div>
 <h1>论文解读</h1>
 <p class="sub">把论文读成可复述的结构：问题、方法、实验、结论与局限。每篇一个独立 HTML，公式内联，断网可读。</p>
