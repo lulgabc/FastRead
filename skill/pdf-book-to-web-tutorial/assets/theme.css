@@ -166,7 +166,8 @@ h3 .sn{font-family:var(--sans);font-size:12px;color:var(--accent);letter-spacing
 h4{font-size:17.5px;margin:2em 0 .55em;font-weight:700;color:var(--ink)}
 .lede{font-size:18.5px;line-height:1.92;color:var(--ink2);margin:14px 0 26px;max-width:44em}
 .lede:first-letter{}
-p{margin:0 0 1.15em}
+p{margin:0 0 1.15em;overflow-wrap:break-word}
+li,td,.thm-body,.lede,.card p{overflow-wrap:break-word}
 em{font-style:italic}
 strong{font-weight:700}
 .small{font-size:14px;color:var(--muted);line-height:1.75}
@@ -285,7 +286,10 @@ blockquote{margin:1.5em 0;padding:2px 0 2px 20px;border-left:2px solid var(--lin
 
 /* 公式 */
 mjx-container[jax="SVG"]{direction:ltr}
-mjx-container[display="true"]{margin:1.1em 0!important;overflow-x:auto;overflow-y:hidden;padding:2px 0}
+mjx-assistive-mml{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
+mjx-container{max-width:100%}
+p > mjx-container,li > mjx-container,td > mjx-container{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
+mjx-container[display="true"]{margin:1.1em 0!important;overflow-x:auto;overflow-y:hidden;padding:2px 0;max-width:100%}
 
 /* 图卡 */
 figure{margin:2em 0;padding:18px;background:var(--paper2);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
@@ -392,6 +396,9 @@ figcaption b{color:var(--ink2);font-weight:600}
   :root{--fs:16px}
   .wrap{padding:0 17px}
   .topbar{gap:6px;height:56px}
+  .brand-mini{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #proofBtn{display:none}
+  .hero-bgword{display:none}
   .main{padding-top:56px}
   .chapter{padding:40px 0 18px}
   .chap-intro{grid-template-columns:1fr;padding:18px}

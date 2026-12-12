@@ -18,6 +18,15 @@
     "height": 400
   },
   {
+    "file": "Arbitrage-Theory-Continuous-Time-Tutorial.html",
+    "image": "covers/Arbitrage-Theory-Continuous-Time.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/7565194-L.jpg",
+    "matched": "Arbitrage Theory In Continuous Time",
+    "width": 265,
+    "height": 400
+  },
+  {
     "file": "Black-Hat-Python-Tutorial.html",
     "image": "covers/Black-Hat-Python.jpg",
     "source": "Open Library",
@@ -25,6 +34,15 @@
     "matched": "Black Hat Python",
     "width": 386,
     "height": 500
+  },
+  {
+    "file": "Bond-Markets-Fabozzi-Tutorial.html",
+    "image": "covers/Bond-Markets-Fabozzi.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/6970197-L.jpg",
+    "matched": "Bond Markets, Analysis, and Strategies",
+    "width": 185,
+    "height": 230
   },
   {
     "file": "Book-of-PF-Tutorial.html",
@@ -52,6 +70,15 @@
     "matched": "The Brain Abstracted",
     "width": 420,
     "height": 600
+  },
+  {
+    "file": "Brain-That-Changes-Itself-Tutorial.html",
+    "image": "covers/Brain-That-Changes-Itself.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/1333251-L.jpg",
+    "matched": "The Brain That Changes Itself",
+    "width": 333,
+    "height": 500
   },
   {
     "file": "Build-a-Large-Language-Model-Tutorial.html",
@@ -189,6 +216,24 @@
     "height": 475
   },
   {
+    "file": "Dynamic-Portfolio-Optimization-Tutorial.html",
+    "image": "covers/Dynamic-Portfolio-Optimization.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "New Models and Methods in Dynamic Portfolio Optimization",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Empirical-Market-Microstructure-Tutorial.html",
+    "image": "covers/Empirical-Market-Microstructure.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/1128592-L.jpg",
+    "matched": "Empirical Market Microstructure",
+    "width": 329,
+    "height": 500
+  },
+  {
     "file": "Fashion-Faith-Fantasy-Tutorial.html",
     "image": "covers/Fashion-Faith-Fantasy.jpg",
     "source": "Open Library",
@@ -196,6 +241,24 @@
     "matched": "Fashion, Faith, and Fantasy in the New Physics of the Universe",
     "width": 330,
     "height": 500
+  },
+  {
+    "file": "Financial-Mathematics-Continuous-II-Tutorial.html",
+    "image": "covers/Financial-Mathematics-Continuous-II.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Financial Mathematics: A Comprehensive Treatment in Continuous Time",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Financial-Mathematics-Discrete-Tutorial.html",
+    "image": "covers/Financial-Mathematics-Discrete.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Financial Mathematics: A Comprehensive Treatment in Discrete Time",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Financial-Mathematics-Tutorial.html",
@@ -286,6 +349,33 @@
     "matched": "Handbook of Satisfiability Frontiers in Artificial Intelligence and Applications",
     "width": 267,
     "height": 400
+  },
+  {
+    "file": "Hidden-Markov-Models-Finance-II-Tutorial.html",
+    "image": "covers/Hidden-Markov-Models-Finance-II.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/1192394-L.jpg",
+    "matched": "Hidden Markov models in finance",
+    "width": 324,
+    "height": 500
+  },
+  {
+    "file": "Hidden-Markov-Models-Finance-Tutorial.html",
+    "image": "covers/Hidden-Markov-Models-Finance.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/1192394-L.jpg",
+    "matched": "Hidden Markov models in finance",
+    "width": 324,
+    "height": 500
+  },
+  {
+    "file": "High-Frequency-Financial-Econometrics-Tutorial.html",
+    "image": "covers/High-Frequency-Financial-Econometrics.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/9015509-L.jpg",
+    "matched": "High-Frequency Financial Econometrics",
+    "width": 332,
+    "height": 500
   },
   {
     "file": "Human-Action-Tutorial.html",
@@ -387,6 +477,15 @@
     "height": 500
   },
   {
+    "file": "Little-Book-Hedge-Funds-Tutorial.html",
+    "image": "covers/Little-Book-Hedge-Funds.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "The Little Book of Hedge Funds",
+    "width": 420,
+    "height": 600
+  },
+  {
     "file": "Little-Book-of-Semaphores-Tutorial.html",
     "image": "covers/Little-Book-of-Semaphores.jpg",
     "source": "Open Library",
@@ -432,11 +531,29 @@
     "height": 600
   },
   {
+    "file": "Malliavin-Calculus-Finance-Tutorial.html",
+    "image": "covers/Malliavin-Calculus-Finance.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/12414523-L.jpg",
+    "matched": "Malliavin Calculus in Finance",
+    "width": 258,
+    "height": 400
+  },
+  {
     "file": "Mathematical-Logic-Ebbinghaus-Tutorial.html",
     "image": "covers/Mathematical-Logic-Ebbinghaus.jpg",
     "source": "generated",
     "source_url": "",
     "matched": "Mathematical Logic",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Mathematical-Modeling-Economics-Finance-Tutorial.html",
+    "image": "covers/Mathematical-Modeling-Economics-Finance.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Mathematical Modeling in Economics and Finance",
     "width": 420,
     "height": 600
   },
@@ -477,6 +594,15 @@
     "height": 500
   },
   {
+    "file": "Physical-Signature-Computation-Tutorial.html",
+    "image": "covers/Physical-Signature-Computation.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "The Physical Signature of Computation",
+    "width": 420,
+    "height": 600
+  },
+  {
     "file": "Portfolio-Theory-Arbitrage-Tutorial.html",
     "image": "covers/Portfolio-Theory-Arbitrage.jpg",
     "source": "Open Library",
@@ -502,6 +628,15 @@
     "matched": "Practical Reverse Engineering",
     "width": 398,
     "height": 500
+  },
+  {
+    "file": "Probability-Theory-Quantitative-Scientists-Tutorial.html",
+    "image": "covers/Probability-Theory-Quantitative-Scientists.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Probability Theory for Quantitative Scientists",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Probability-and-Computing-Tutorial.html",
@@ -639,6 +774,24 @@
     "height": 315
   },
   {
+    "file": "Trades-Quotes-Prices-Tutorial.html",
+    "image": "covers/Trades-Quotes-Prices.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Trades, Quotes and Prices",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Trading-Volatility-Bennett-Tutorial.html",
+    "image": "covers/Trading-Volatility-Bennett.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/11752739-L.jpg",
+    "matched": "Trading Volatility",
+    "width": 406,
+    "height": 500
+  },
+  {
     "file": "Turing-Collected-Works-Tutorial.html",
     "image": "covers/Turing-Collected-Works.jpg",
     "source": "Open Library",
@@ -653,6 +806,15 @@
     "source": "generated",
     "source_url": "",
     "matched": "Collected Works of Alan M. Turing, Vol. 3: Morphogenesis",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Volatility-Smile-Tutorial.html",
+    "image": "covers/Volatility-Smile.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "The Volatility Smile",
     "width": 420,
     "height": 600
   },

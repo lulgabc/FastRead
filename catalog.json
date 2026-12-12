@@ -748,5 +748,167 @@
     "category": "数学 · 分析与代数",
     "batch": "Books7",
     "added": "2026-12-12"
+  },
+  {
+    "file": "Arbitrage-Theory-Continuous-Time-Tutorial.html",
+    "title": "Arbitrage Theory in Continuous Time",
+    "subtitle": "Fourth Edition",
+    "author": "Tomas Björk",
+    "pages": 546,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Bond-Markets-Fabozzi-Tutorial.html",
+    "title": "Bond Markets, Analysis, and Strategies",
+    "subtitle": "Tenth Edition",
+    "author": "Frank J. Fabozzi & Francesco A. Fabozzi",
+    "pages": 1361,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Empirical-Market-Microstructure-Tutorial.html",
+    "title": "Empirical Market Microstructure",
+    "subtitle": "The Institutions, Economics and Econometrics of Securities Trading",
+    "author": "Joel Hasbrouck",
+    "pages": 209,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Financial-Mathematics-Discrete-Tutorial.html",
+    "title": "Financial Mathematics: A Comprehensive Treatment in Discrete Time",
+    "subtitle": "Discrete-time models",
+    "author": "Giuseppe Campolieti & Roman N. Makarov",
+    "pages": 590,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Financial-Mathematics-Continuous-II-Tutorial.html",
+    "title": "Financial Mathematics: A Comprehensive Treatment in Continuous Time",
+    "subtitle": "Volume II",
+    "author": "Giuseppe Campolieti & Roman N. Makarov",
+    "pages": 511,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Hidden-Markov-Models-Finance-Tutorial.html",
+    "title": "Hidden Markov Models in Finance",
+    "subtitle": "International Series in Operations Research & Management Science 104",
+    "author": "Rogemar S. Mamon & Robert J. Elliott",
+    "pages": 206,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Hidden-Markov-Models-Finance-II-Tutorial.html",
+    "title": "Hidden Markov Models in Finance",
+    "subtitle": "Further Developments and Applications · Volume II",
+    "author": "Rogemar S. Mamon & Robert J. Elliott (eds.)",
+    "pages": 280,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "High-Frequency-Financial-Econometrics-Tutorial.html",
+    "title": "High-Frequency Financial Econometrics",
+    "subtitle": "Volatility, jumps and microstructure noise",
+    "author": "Yacine Aït-Sahalia & Jean Jacod",
+    "pages": 684,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Malliavin-Calculus-Finance-Tutorial.html",
+    "title": "Malliavin Calculus in Finance",
+    "subtitle": "Theory and Practice · Second Edition",
+    "author": "Elisa Alòs & David García Lorite",
+    "pages": 394,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Mathematical-Modeling-Economics-Finance-Tutorial.html",
+    "title": "Mathematical Modeling in Economics and Finance",
+    "subtitle": "Probability, stochastic processes and differential equations",
+    "author": "Steven R. Dunbar",
+    "pages": 250,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Dynamic-Portfolio-Optimization-Tutorial.html",
+    "title": "New Models and Methods in Dynamic Portfolio Optimization",
+    "subtitle": "Stochastic control and mean-variance approaches",
+    "author": "Lijun Bo & Xiang Yu",
+    "pages": 342,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Probability-Theory-Quantitative-Scientists-Tutorial.html",
+    "title": "Probability Theory for Quantitative Scientists",
+    "subtitle": "Probability, statistics and stochastic processes",
+    "author": "Luca Leuzzi, Enzo Marinari & Giorgio Parisi",
+    "pages": 427,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Brain-That-Changes-Itself-Tutorial.html",
+    "title": "The Brain That Changes Itself",
+    "subtitle": "Stories of Personal Triumph from the Frontiers of Brain Science",
+    "author": "Norman Doidge",
+    "pages": 384,
+    "category": "认知科学 · 哲学",
+    "batch": "Books8"
+  },
+  {
+    "file": "Little-Book-Hedge-Funds-Tutorial.html",
+    "title": "The Little Book of Hedge Funds",
+    "subtitle": "What You Need to Know About Hedge Funds, but the Managers Won’t Tell You · 2nd Edition",
+    "author": "Anthony Scaramucci",
+    "pages": 195,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Physical-Signature-Computation-Tutorial.html",
+    "title": "The Physical Signature of Computation",
+    "subtitle": "A Robust Mapping Account",
+    "author": "Neal G. Anderson & Gualtiero Piccinini",
+    "pages": 357,
+    "category": "认知科学 · 哲学",
+    "batch": "Books8"
+  },
+  {
+    "file": "Volatility-Smile-Tutorial.html",
+    "title": "The Volatility Smile",
+    "subtitle": "Volatility modelling and option pricing",
+    "author": "Emanuel Derman, Michael B. Miller & David Park",
+    "pages": 528,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Trades-Quotes-Prices-Tutorial.html",
+    "title": "Trades, Quotes and Prices",
+    "subtitle": "Financial Markets Under the Microscope",
+    "author": "Jean-Philippe Bouchaud, Julius Bonart et al.",
+    "pages": 463,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
+  },
+  {
+    "file": "Trading-Volatility-Bennett-Tutorial.html",
+    "title": "Trading Volatility",
+    "subtitle": "Correlation, term structure and skew",
+    "author": "Colin Bennett",
+    "pages": 317,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books8"
   }
 ]

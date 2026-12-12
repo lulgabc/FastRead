@@ -2,7 +2,7 @@
 
 私人阅读库：把技术书拆成**可读、可查、可自测**的中文单页教程。
 
-- **75 本**书 · **约 41,085 页**原书
+- **93 本**书 · **约 49,129 页**原书
 - 每个教程是一个独立 HTML 文件，MathJax 已内联，**断网可读**
 - 每本含：主线讲解、关键定义/定理/算法、例子、速查表、常见坑
 - 数学/理论书含定理盒与公式；系统/编程书含命令、代码与故障案例
@@ -48,15 +48,31 @@
 | 教程 | 作者 | 页数 | 打开 |
 |---|---|---:|---|
 | An Introductory Course on Mathematical Game Theory and Applications | Julio González-Díaz, Ignacio García-Jurado & M. Gloria Fiestras-Janeiro | 432 | [HTML](books/Game-Theory-Tutorial.html) |
+| Arbitrage Theory in Continuous Time：Fourth Edition | Tomas Björk | 546 | [HTML](books/Arbitrage-Theory-Continuous-Time-Tutorial.html) |
+| Bond Markets, Analysis, and Strategies：Tenth Edition | Frank J. Fabozzi & Francesco A. Fabozzi | 1361 | [HTML](books/Bond-Markets-Fabozzi-Tutorial.html) |
+| Empirical Market Microstructure：The Institutions, Economics and Econometrics of Securities Trading | Joel Hasbrouck | 209 | [HTML](books/Empirical-Market-Microstructure-Tutorial.html) |
 | Financial Mathematics：A Comprehensive Treatment | Giuseppe Campolieti & Roman N. Makarov | 826 | [HTML](books/Financial-Mathematics-Tutorial.html) |
+| Financial Mathematics: A Comprehensive Treatment in Continuous Time：Volume II | Giuseppe Campolieti & Roman N. Makarov | 511 | [HTML](books/Financial-Mathematics-Continuous-II-Tutorial.html) |
+| Financial Mathematics: A Comprehensive Treatment in Discrete Time：Discrete-time models | Giuseppe Campolieti & Roman N. Makarov | 590 | [HTML](books/Financial-Mathematics-Discrete-Tutorial.html) |
 | Fundamentals of Stochastic Filtering | Alan Bain & Dan Crisan | 395 | [HTML](books/Stochastic-Filtering-Tutorial.html) |
+| Hidden Markov Models in Finance：International Series in Operations Research & Management Science 104 | Rogemar S. Mamon & Robert J. Elliott | 206 | [HTML](books/Hidden-Markov-Models-Finance-Tutorial.html) |
+| Hidden Markov Models in Finance：Further Developments and Applications · Volume II | Rogemar S. Mamon & Robert J. Elliott (eds.) | 280 | [HTML](books/Hidden-Markov-Models-Finance-II-Tutorial.html) |
+| High-Frequency Financial Econometrics：Volatility, jumps and microstructure noise | Yacine Aït-Sahalia & Jean Jacod | 684 | [HTML](books/High-Frequency-Financial-Econometrics-Tutorial.html) |
 | Information Theory and Coding by Example：Probabilistic and algebraic coding, with worked examples | Mark Kelbert & Yuri Suhov | 528 | [HTML](books/Information-Theory-Coding-Example-Tutorial.html) |
 | Information Theory: From Coding to Learning：Entropy, coding, statistics and learning | Yury Polyanskiy & Yihong Wu | 620 | [HTML](books/Information-Theory-Coding-Learning-Tutorial.html) |
 | Inside the Black Box：A Simple Guide to Systematic Investing · Third Edition | Rishi K. Narang | 365 | [HTML](books/Inside-the-Black-Box-Tutorial.html) |
 | Integer Programming：Models, Algorithms and Applications | Laurence A. Wolsey | 360 | [HTML](books/Integer-Programming-Tutorial.html) |
 | Linear and Convex Optimization | Michael H. Veatch | 387 | [HTML](books/Linear-Convex-Optimization-Tutorial.html) |
+| Malliavin Calculus in Finance：Theory and Practice · Second Edition | Elisa Alòs & David García Lorite | 394 | [HTML](books/Malliavin-Calculus-Finance-Tutorial.html) |
+| Mathematical Modeling in Economics and Finance：Probability, stochastic processes and differential equations | Steven R. Dunbar | 250 | [HTML](books/Mathematical-Modeling-Economics-Finance-Tutorial.html) |
+| New Models and Methods in Dynamic Portfolio Optimization：Stochastic control and mean-variance approaches | Lijun Bo & Xiang Yu | 342 | [HTML](books/Dynamic-Portfolio-Optimization-Tutorial.html) |
 | Portfolio Theory and Arbitrage：A Course in Mathematical Finance | Ioannis Karatzas & Constantinos Kardaras | 328 | [HTML](books/Portfolio-Theory-Arbitrage-Tutorial.html) |
 | Probability and Computing | Randomization and Probabilistic Techniques in Algorithms and Data Analysis | 490 | [HTML](books/Probability-and-Computing-Tutorial.html) |
+| Probability Theory for Quantitative Scientists：Probability, statistics and stochastic processes | Luca Leuzzi, Enzo Marinari & Giorgio Parisi | 427 | [HTML](books/Probability-Theory-Quantitative-Scientists-Tutorial.html) |
+| The Little Book of Hedge Funds：What You Need to Know About Hedge Funds, but the Managers Won’t Tell You · 2nd Edition | Anthony Scaramucci | 195 | [HTML](books/Little-Book-Hedge-Funds-Tutorial.html) |
+| The Volatility Smile：Volatility modelling and option pricing | Emanuel Derman, Michael B. Miller & David Park | 528 | [HTML](books/Volatility-Smile-Tutorial.html) |
+| Trades, Quotes and Prices：Financial Markets Under the Microscope | Jean-Philippe Bouchaud, Julius Bonart et al. | 463 | [HTML](books/Trades-Quotes-Prices-Tutorial.html) |
+| Trading Volatility：Correlation, term structure and skew | Colin Bennett | 317 | [HTML](books/Trading-Volatility-Bennett-Tutorial.html) |
 
 ### 逻辑 · 形式方法 · 理论计算机
 
@@ -129,6 +145,8 @@
 |---|---|---:|---|
 | The Border Between Seeing and Thinking | Ned Block | 561 | [HTML](books/Border-Seeing-Thinking-Tutorial.html) |
 | The Brain Abstracted | M. Chirimuuta | 377 | [HTML](books/Brain-Abstracted-Tutorial.html) |
+| The Brain That Changes Itself：Stories of Personal Triumph from the Frontiers of Brain Science | Norman Doidge | 384 | [HTML](books/Brain-That-Changes-Itself-Tutorial.html) |
+| The Physical Signature of Computation：A Robust Mapping Account | Neal G. Anderson & Gualtiero Piccinini | 357 | [HTML](books/Physical-Signature-Computation-Tutorial.html) |
 
 ### 经济学
 
@@ -162,7 +180,7 @@
 - 直接双击 HTML 即可；侧栏目录、搜索、暗色模式、字号、证明折叠都在页面内。
 - 顶部有「‹ 书库 ›」：上一本 / 返回索引 / 下一本；关闭页面再打开会回到上次阅读位置。
 - 每节标题右侧的 ☆ 收藏该节（侧栏显示 ★）；选中正文可高亮，点击高亮即可移除。两者都只存在本机浏览器里。
-- 每本都是单文件，约 2.3 MB；75 本合计约 174 MB。
+- 每本都是单文件，约 2.3 MB；93 本合计约 215 MB。
 - 原书 PDF 不在此仓库中；这里只保存学习版教程。
 - `books/Index-Books1.html`、`books/Index-Books2.html` 是两批生成时的原始索引。
 
