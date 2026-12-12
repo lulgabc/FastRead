@@ -9,6 +9,15 @@
     "height": 500
   },
   {
+    "file": "Analysis-Boolean-Functions-Tutorial.html",
+    "image": "covers/Analysis-Boolean-Functions.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/7721190-L.jpg",
+    "matched": "Analysis Of Boolean Functions",
+    "width": 267,
+    "height": 400
+  },
+  {
     "file": "Black-Hat-Python-Tutorial.html",
     "image": "covers/Black-Hat-Python.jpg",
     "source": "Open Library",
@@ -288,6 +297,24 @@
     "height": 193
   },
   {
+    "file": "Information-Theory-Coding-Example-Tutorial.html",
+    "image": "covers/Information-Theory-Coding-Example.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/7827588-L.jpg",
+    "matched": "Information Theory and Coding by Example",
+    "width": 279,
+    "height": 400
+  },
+  {
+    "file": "Information-Theory-Coding-Learning-Tutorial.html",
+    "image": "covers/Information-Theory-Coding-Learning.jpg",
+    "source": "Open Library",
+    "source_url": "https://covers.openlibrary.org/b/id/7353083-L.jpg",
+    "matched": "Information Theory, Inference & Learning Algorithms",
+    "width": 381,
+    "height": 500
+  },
+  {
     "file": "Inside-the-Black-Box-Tutorial.html",
     "image": "covers/Inside-the-Black-Box.jpg",
     "source": "Open Library",
@@ -554,6 +581,15 @@
     "source": "generated",
     "source_url": "",
     "matched": "A Course of Higher Mathematics, Vol. 3-1",
+    "width": 420,
+    "height": 600
+  },
+  {
+    "file": "Stanley-Selected-Works-Tutorial.html",
+    "image": "covers/Stanley-Selected-Works.jpg",
+    "source": "generated",
+    "source_url": "",
+    "matched": "Selected Works of Richard P. Stanley",
     "width": 420,
     "height": 600
   },

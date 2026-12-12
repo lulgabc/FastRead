@@ -637,5 +637,41 @@
     "pages": 420,
     "category": "逻辑 · 形式方法 · 理论计算机",
     "batch": "Books6"
+  },
+  {
+    "file": "Analysis-Boolean-Functions-Tutorial.html",
+    "title": "Analysis of Boolean Functions",
+    "subtitle": "Fourier analysis, influences and pseudorandomness",
+    "author": "Ryan O’Donnell",
+    "pages": 419,
+    "category": "数学 · 分析与代数",
+    "batch": "Books7"
+  },
+  {
+    "file": "Information-Theory-Coding-Learning-Tutorial.html",
+    "title": "Information Theory: From Coding to Learning",
+    "subtitle": "Entropy, coding, statistics and learning",
+    "author": "Yury Polyanskiy & Yihong Wu",
+    "pages": 620,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books7"
+  },
+  {
+    "file": "Information-Theory-Coding-Example-Tutorial.html",
+    "title": "Information Theory and Coding by Example",
+    "subtitle": "Probabilistic and algebraic coding, with worked examples",
+    "author": "Mark Kelbert & Yuri Suhov",
+    "pages": 528,
+    "category": "优化 · 金融 · 概率",
+    "batch": "Books7"
+  },
+  {
+    "file": "Stanley-Selected-Works-Tutorial.html",
+    "title": "Selected Works of Richard P. Stanley",
+    "subtitle": "Collected papers on combinatorics",
+    "author": "Richard P. Stanley (eds. Hersh, Lam, Pylyavskyy, Reiner)",
+    "pages": 842,
+    "category": "数学 · 分析与代数",
+    "batch": "Books7"
   }
 ]

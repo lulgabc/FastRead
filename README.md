@@ -2,7 +2,7 @@
 
 私人阅读库：把技术书拆成**可读、可查、可自测**的中文单页教程。
 
-- **71 本**书 · **约 38,676 页**原书
+- **75 本**书 · **约 41,085 页**原书
 - 每个教程是一个独立 HTML 文件，MathJax 已内联，**断网可读**
 - 每本含：主线讲解、关键定义/定理/算法、例子、速查表、常见坑
 - 数学/理论书含定理盒与公式；系统/编程书含命令、代码与故障案例
@@ -20,12 +20,14 @@
 | A Course of Higher Mathematics, Vol. 1：Elementary Calculus | Vladimir I. Smirnov | 551 | [HTML](books/Smirnov-Vol-1-Tutorial.html) |
 | A Course of Higher Mathematics, Vol. 2：Advanced Calculus | Vladimir I. Smirnov | 637 | [HTML](books/Smirnov-Vol-2-Tutorial.html) |
 | A Course of Higher Mathematics, Vol. 3-1：Linear Algebra | Vladimir I. Smirnov | 336 | [HTML](books/Smirnov-Vol-3-1-Tutorial.html) |
+| Analysis of Boolean Functions：Fourier analysis, influences and pseudorandomness | Ryan O’Donnell | 419 | [HTML](books/Analysis-Boolean-Functions-Tutorial.html) |
 | Collected Works of Alan M. Turing, Vol. 3: Morphogenesis | P. T. Saunders (ed.) | 159 | [HTML](books/Turing-Morphogenesis-Tutorial.html) |
 | Concrete Mathematics：A Foundation for Computer Science | Graham, Knuth & Patashnik | 690 | [HTML](books/Concrete-Mathematics-Tutorial.html) |
 | Fundamentals of Fourier Analysis | Loukas Grafakos | 416 | [HTML](books/Fourier-Analysis-Tutorial.html) |
 | Group Theory in a Nutshell for Physicists | Anthony Zee | 633 | [HTML](books/Group-Theory-Zee-Tutorial.html) |
 | Linear Algebra：A Beginning Graduate Student’s Guide | Jonathan S. Golan | 444 | [HTML](books/Linear-Algebra-Golan-Tutorial.html) |
 | Linear Algebra for Computer Vision, Robotics, and Machine Learning：A Geometric and Computational Introduction | Jean Gallier & Jocelyn Quaintance | 788 | [HTML](books/Linear-Algebra-Vision-Robotics-ML-Tutorial.html) |
+| Selected Works of Richard P. Stanley：Collected papers on combinatorics | Richard P. Stanley (eds. Hersh, Lam, Pylyavskyy, Reiner) | 842 | [HTML](books/Stanley-Selected-Works-Tutorial.html) |
 | The Renormalization Group and Condensed Matter Physics | David R. Nelson & Grace H. Zhang | 329 | [HTML](books/Renormalization-Group-Tutorial.html) |
 
 ### 数学 · 物理 · 理论
@@ -48,6 +50,8 @@
 | An Introductory Course on Mathematical Game Theory and Applications | Julio González-Díaz, Ignacio García-Jurado & M. Gloria Fiestras-Janeiro | 432 | [HTML](books/Game-Theory-Tutorial.html) |
 | Financial Mathematics：A Comprehensive Treatment | Giuseppe Campolieti & Roman N. Makarov | 826 | [HTML](books/Financial-Mathematics-Tutorial.html) |
 | Fundamentals of Stochastic Filtering | Alan Bain & Dan Crisan | 395 | [HTML](books/Stochastic-Filtering-Tutorial.html) |
+| Information Theory and Coding by Example：Probabilistic and algebraic coding, with worked examples | Mark Kelbert & Yuri Suhov | 528 | [HTML](books/Information-Theory-Coding-Example-Tutorial.html) |
+| Information Theory: From Coding to Learning：Entropy, coding, statistics and learning | Yury Polyanskiy & Yihong Wu | 620 | [HTML](books/Information-Theory-Coding-Learning-Tutorial.html) |
 | Inside the Black Box：A Simple Guide to Systematic Investing · Third Edition | Rishi K. Narang | 365 | [HTML](books/Inside-the-Black-Box-Tutorial.html) |
 | Integer Programming：Models, Algorithms and Applications | Laurence A. Wolsey | 360 | [HTML](books/Integer-Programming-Tutorial.html) |
 | Linear and Convex Optimization | Michael H. Veatch | 387 | [HTML](books/Linear-Convex-Optimization-Tutorial.html) |
@@ -158,7 +162,7 @@
 - 直接双击 HTML 即可；侧栏目录、搜索、暗色模式、字号、证明折叠都在页面内。
 - 顶部有「‹ 书库 ›」：上一本 / 返回索引 / 下一本；关闭页面再打开会回到上次阅读位置。
 - 每节标题右侧的 ☆ 收藏该节（侧栏显示 ★）；选中正文可高亮，点击高亮即可移除。两者都只存在本机浏览器里。
-- 每本都是单文件，约 2.3 MB；71 本合计约 165 MB。
+- 每本都是单文件，约 2.3 MB；75 本合计约 174 MB。
 - 原书 PDF 不在此仓库中；这里只保存学习版教程。
 - `books/Index-Books1.html`、`books/Index-Books2.html` 是两批生成时的原始索引。
 
