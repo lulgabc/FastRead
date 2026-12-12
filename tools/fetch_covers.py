@@ -15,6 +15,7 @@ Usage:
     python3 tools/fetch_covers.py --only Computer-Architecture-Quantitative-Tutorial.html
 """
 import argparse
+import difflib
 import io
 import json
 import re
@@ -74,17 +75,32 @@ def fetch_bytes(url, timeout=60):
         return r.read()
 
 
+def surnames(values):
+    out = set()
+    if isinstance(values, str):
+        values = [values]
+    for value in values or []:
+        for part in re.split(r"[,;&]|\band\b", str(value)):
+            words = [w for w in norm(part).split() if len(w) > 2]
+            if words:
+                out.add(words[-1])
+    return out
+
+
 def openlibrary(book):
-    title = book["title"].split(":")[0].strip()
+    full = book["title"]
+    title = full.split(":")[0].strip()
     surname = (book.get("author", "").replace("&", ",").split(",")[0].split()[-1:]
                or [""])[0]
     queries = [OVERRIDES.get(book["file"]) or title]
     if surname:
         queries.append(f"{title} {surname}")
-    want = toks(title)
+    want = toks(full)
+    book_auth = surnames(book.get("author", ""))
+
     for q in queries:
         url = "https://openlibrary.org/search.json?" + urllib.parse.urlencode(
-            {"q": q, "limit": 20, "fields": "title,author_name,cover_i,first_publish_year"})
+            {"q": q, "limit": 25, "fields": "title,author_name,cover_i,first_publish_year"})
         try:
             data = get_json(url, timeout=60)
         except Exception:
@@ -93,12 +109,30 @@ def openlibrary(book):
         for doc in data.get("docs", []):
             if not doc.get("cover_i"):
                 continue
-            doc_title = doc.get("title", "")
-            if not toks(doc_title):
+            ctitle = re.sub(r"\s+", " ", doc.get("title", "")).strip()
+            if not ctitle:
                 continue
-            score = len(want & toks(doc_title)) / max(1, len(want))
-            if score >= 0.6 and (best is None or score > best[0]):
-                best = (score, int(doc["cover_i"]), doc_title)
+            ratio = difflib.SequenceMatcher(None, norm(full), norm(ctitle)).ratio()
+            cw = toks(ctitle)
+            contain = len(want & cw) / max(1, len(want))
+            doc_auth = surnames(doc.get("author_name", []))
+            author_ok = (bool(book_auth & doc_auth)
+                         if (book_auth and doc_auth) else None)
+
+            ok = False
+            if ratio >= 0.85:
+                ok = True
+            elif contain >= 0.90 and len(want) >= 3 and author_ok is not False:
+                ok = True
+            elif contain >= 0.99 and len(want) <= 2 and author_ok is True:
+                ok = True
+            if author_ok is False and ratio < 0.95:
+                ok = False
+            if not ok:
+                continue
+            score = max(ratio, contain)
+            if best is None or score > best[0]:
+                best = (score, int(doc["cover_i"]), ctitle)
         if best:
             return (f"https://covers.openlibrary.org/b/id/{best[1]}-L.jpg",
                     "Open Library", best[2])
@@ -164,6 +198,8 @@ def main():
                 print(f"  {slug}: {name} failed ({e})")
         if not got:
             missing += 1
+            if args.force and dest.exists():
+                dest.unlink()
             print(f"  {slug}: no cover")
             continue
         url, source, matched = got

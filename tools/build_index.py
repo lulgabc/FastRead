@@ -486,17 +486,22 @@ scrollbar-width:thin;scrollbar-color:#c4b7a0 transparent}
 .tl.dragging{cursor:grabbing;scroll-snap-type:none}
 .tl::-webkit-scrollbar{height:8px}
 .tl::-webkit-scrollbar-thumb{background:#d8cdb9;border-radius:4px}
-.tl-card{flex:0 0 232px;scroll-snap-align:start;background:var(--paper2);border:1px solid var(--line);
-border-radius:11px;padding:12px 14px;text-decoration:none;color:inherit;transition:.15s}
-.tl-card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(60,45,20,.1);border-color:#c4b7a0}
-.tl-meta{display:flex;justify-content:space-between;align-items:center;font-family:ui-sans-serif,system-ui;
-font-size:10.5px;color:var(--muted);letter-spacing:.03em}
-.tl-kind{color:var(--teal);border:1px solid color-mix(in srgb,var(--teal) 40%,transparent);
-border-radius:999px;padding:1px 7px;font-size:10px}
-.tl-kind.paper{color:var(--violet);border-color:color-mix(in srgb,var(--violet) 40%,transparent)}
-.tl-title{font-weight:700;font-size:14px;line-height:1.38;margin-top:7px;display:-webkit-box;
--webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.tl-sub{font-size:11px;color:var(--muted);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-card{flex:0 0 158px;scroll-snap-align:start;background:var(--paper2);border:1px solid var(--line);
+border-radius:11px;text-decoration:none;color:inherit;transition:.15s;overflow:hidden}
+.tl-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(60,45,20,.14);border-color:#c4b7a0}
+.tl-cover{aspect-ratio:3/4;background:var(--paper3);overflow:hidden}
+.tl-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.tl-noimg{display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px}
+.tl-paper{background:linear-gradient(160deg,#2b3a4a,#1b2430);color:#f4efe4;padding:14px 13px;
+display:flex;flex-direction:column;justify-content:space-between}
+.tl-paper span{font-family:ui-sans-serif,system-ui;font-size:9.5px;letter-spacing:.2em;opacity:.65}
+.tl-paper b{font-size:13px;line-height:1.45;font-weight:600;display:-webkit-box;
+-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.tl-paper em{font-style:normal;font-size:10px;opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-cap{padding:9px 11px 12px}
+.tl-cap time{font-family:ui-sans-serif,system-ui;font-size:10px;color:var(--muted);letter-spacing:.03em}
+.tl-title{font-size:12.5px;font-weight:600;line-height:1.35;margin-top:3px;display:-webkit-box;
+-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .viz{display:grid;grid-template-columns:250px 1fr;gap:30px;align-items:center;margin-top:6px}
 .donut{position:relative;width:240px;max-width:100%}
 .donut svg{width:100%;height:auto;display:block}
@@ -530,13 +535,24 @@ for p in PAPERS:
                      "sub": p.get("venue") or "论文"})
 timeline.sort(key=lambda e: (e["date"], e["title"]), reverse=True)
 
-tl_cards = "".join(
-    f'<a class="tl-card" href="{esc(e["href"], quote=True)}">'
-    f'<div class="tl-meta"><time>{esc(e["date"])}</time>'
-    f'<span class="tl-kind {"paper" if e["kind"] == "论文" else ""}">{e["kind"]}</span></div>'
-    f'<div class="tl-title">{esc(e["title"])}</div>'
-    f'<div class="tl-sub">{esc(e["sub"])}</div></a>'
-    for e in timeline)
+def tl_card(e):
+    href = esc(e["href"], quote=True)
+    title = esc(e["title"])
+    if e["kind"] == "书":
+        slug = e["href"].removeprefix("books/").removesuffix("-Tutorial.html")
+        img = ROOT / "covers" / f"{slug}.jpg"
+        media = (f'<div class="tl-cover"><img src="covers/{slug}.jpg" alt="" loading="lazy"></div>'
+                 if img.exists() else
+                 '<div class="tl-cover tl-noimg">书</div>')
+    else:
+        short = esc(e["title"][:90] + ("…" if len(e["title"]) > 90 else ""))
+        media = (f'<div class="tl-cover tl-paper"><span>PAPER</span>'
+                 f'<b>{short}</b><em>{esc(e["sub"])}</em></div>')
+    return (f'<a class="tl-card" href="{href}" title="{title}">{media}'
+            f'<div class="tl-cap"><time>{esc(e["date"])}</time>'
+            f'<div class="tl-title">{title}</div></div></a>')
+
+tl_cards = "".join(tl_card(e) for e in timeline)
 
 cat_counts = Counter(r["category"] for r in ROWS)
 cat_items = sorted(cat_counts.items(), key=lambda kv: (-kv[1], kv[0]))

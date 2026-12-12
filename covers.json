@@ -47,11 +47,11 @@
   {
     "file": "Brain-Abstracted-Tutorial.html",
     "image": "covers/Brain-Abstracted.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/8630956-L.jpg",
-    "matched": "The computational brain",
-    "width": 337,
-    "height": 500
+    "source": "generated",
+    "source_url": "",
+    "matched": "The Brain Abstracted",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Build-a-Large-Language-Model-Tutorial.html",
@@ -218,11 +218,11 @@
   {
     "file": "Formal-Methods-Appetizer-Tutorial.html",
     "image": "covers/Formal-Methods-Appetizer.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/9418364-L.jpg",
-    "matched": "Formal Methods in Computer Science",
-    "width": 331,
-    "height": 500
+    "source": "generated",
+    "source_url": "",
+    "matched": "Formal Methods: An Appetizer",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Formal-Reasoning-About-Programs-Tutorial.html",
@@ -236,11 +236,11 @@
   {
     "file": "Fourier-Analysis-Tutorial.html",
     "image": "covers/Fourier-Analysis.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/9374932-L.jpg",
-    "matched": "Digital Fourier Analysis",
-    "width": 333,
-    "height": 500
+    "source": "generated",
+    "source_url": "",
+    "matched": "Fundamentals of Fourier Analysis",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Game-Theory-Tutorial.html",
@@ -283,7 +283,7 @@
     "image": "covers/Handbook-of-Satisfiability.jpg",
     "source": "Open Library",
     "source_url": "https://covers.openlibrary.org/b/id/7865197-L.jpg",
-    "matched": "Handbook of Satisfiability\r\n            \r\n                Frontiers in Artificial Intelligence and Applications",
+    "matched": "Handbook of Satisfiability Frontiers in Artificial Intelligence and Applications",
     "width": 267,
     "height": 400
   },
@@ -308,11 +308,11 @@
   {
     "file": "Information-Theory-Coding-Learning-Tutorial.html",
     "image": "covers/Information-Theory-Coding-Learning.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/7353083-L.jpg",
-    "matched": "Information Theory, Inference & Learning Algorithms",
-    "width": 381,
-    "height": 500
+    "source": "generated",
+    "source_url": "",
+    "matched": "Information Theory: From Coding to Learning",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Inside-the-Black-Box-Tutorial.html",
@@ -336,8 +336,8 @@
     "file": "Integer-Programming-Tutorial.html",
     "image": "covers/Integer-Programming.jpg",
     "source": "Open Library",
-    "source_url": "",
-    "matched": "",
+    "source_url": "https://covers.openlibrary.org/b/id/302881-L.jpg",
+    "matched": "Integer programming",
     "width": 296,
     "height": 475
   },
@@ -354,10 +354,10 @@
     "file": "Linear-Algebra-Golan-Tutorial.html",
     "image": "covers/Linear-Algebra-Golan.jpg",
     "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/1496652-L.jpg",
-    "matched": "Foundations of linear algebra",
-    "width": 333,
-    "height": 500
+    "source_url": "https://covers.openlibrary.org/b/id/89590-L.jpg",
+    "matched": "Linear algebra",
+    "width": 307,
+    "height": 475
   },
   {
     "file": "Linear-Algebra-Vision-Robotics-ML-Tutorial.html",
@@ -371,11 +371,11 @@
   {
     "file": "Linear-Convex-Optimization-Tutorial.html",
     "image": "covers/Linear-Convex-Optimization.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/1499140-L.jpg",
-    "matched": "Totally convex functions for fixed points computation and infinite dimensional optimization",
-    "width": 317,
-    "height": 500
+    "source": "generated",
+    "source_url": "",
+    "matched": "Linear and Convex Optimization",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Linux-LPIC1-Tutorial.html",
@@ -407,11 +407,11 @@
   {
     "file": "Logic-for-Programmers-Tutorial.html",
     "image": "covers/Logic-for-Programmers.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/1275178-L.jpg",
-    "matched": "Logic and structured design for computer programmers",
-    "width": 364,
-    "height": 475
+    "source": "generated",
+    "source_url": "",
+    "matched": "Logic for Programmers",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Logic-in-Computer-Science-Tutorial.html",
@@ -425,11 +425,11 @@
   {
     "file": "Logique-Arithmetique-Tutorial.html",
     "image": "covers/Logique-Arithmetique.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/3099523-L.jpg",
-    "matched": "Logique arithmétique et techniques synchrones",
-    "width": 310,
-    "height": 475
+    "source": "generated",
+    "source_url": "",
+    "matched": "Logique arithmétique",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Mathematical-Logic-Ebbinghaus-Tutorial.html",
@@ -489,8 +489,8 @@
     "file": "Practical-Binary-Analysis-Tutorial.html",
     "image": "covers/Practical-Binary-Analysis.jpg",
     "source": "Open Library",
-    "source_url": "",
-    "matched": "",
+    "source_url": "https://covers.openlibrary.org/b/id/8817543-L.jpg",
+    "matched": "Practical Binary Analysis",
     "width": 378,
     "height": 500
   },
@@ -507,8 +507,8 @@
     "file": "Probability-and-Computing-Tutorial.html",
     "image": "covers/Probability-and-Computing.jpg",
     "source": "Open Library",
-    "source_url": "",
-    "matched": "",
+    "source_url": "https://covers.openlibrary.org/b/id/9144495-L.jpg",
+    "matched": "Probability and Computing",
     "width": 180,
     "height": 259
   },
@@ -623,20 +623,20 @@
   {
     "file": "Theory-of-Computation-Kozen-Tutorial.html",
     "image": "covers/Theory-of-Computation-Kozen.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/8665615-L.jpg",
-    "matched": "Introduction to the theory of computation",
-    "width": 344,
-    "height": 500
+    "source": "generated",
+    "source_url": "",
+    "matched": "Theory of Computation",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Thermal-Physics-Tutorial.html",
     "image": "covers/Thermal-Physics.jpg",
     "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/134641-L.jpg",
-    "matched": "An Introduction to Thermal Physics",
-    "width": 389,
-    "height": 475
+    "source_url": "https://covers.openlibrary.org/b/id/8430089-L.jpg",
+    "matched": "Thermal physics",
+    "width": 420,
+    "height": 315
   },
   {
     "file": "Turing-Collected-Works-Tutorial.html",
