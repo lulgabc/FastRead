@@ -10,6 +10,9 @@ Options:
 """
 import argparse
 import json
+from collections import Counter
+import math
+from html import escape as esc
 import subprocess
 import sys
 from pathlib import Path
@@ -470,16 +473,137 @@ text-decoration:none;color:inherit;transition:.15s}
 .latest h3{font-size:15px;margin:0 0 10px;font-family:ui-sans-serif,system-ui}
 .latest a{display:block;padding:9px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none;font-size:13.5px}
 .latest a span{color:var(--muted);font-family:ui-sans-serif,system-ui;font-size:11.5px;margin-left:8px}
-@media(max-width:760px){.panels{grid-template-columns:1fr}}
+.home-block{margin-top:34px}
+.block-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
+.block-head h3{font-size:15px;margin:0;font-family:ui-sans-serif,system-ui;letter-spacing:.02em}
+.block-head .hint2{font-family:ui-sans-serif,system-ui;font-size:11.5px;color:var(--muted)}
+.tl-nav{display:flex;gap:4px}
+.tl-nav button{width:28px;height:28px;border:1px solid var(--line);border-radius:7px;background:var(--paper2);
+color:var(--muted);cursor:pointer;font-size:16px;line-height:1}
+.tl-nav button:hover{background:var(--paper3);color:var(--ink)}
+.tl{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x proximity;cursor:grab;
+scrollbar-width:thin;scrollbar-color:#c4b7a0 transparent}
+.tl.dragging{cursor:grabbing;scroll-snap-type:none}
+.tl::-webkit-scrollbar{height:8px}
+.tl::-webkit-scrollbar-thumb{background:#d8cdb9;border-radius:4px}
+.tl-card{flex:0 0 232px;scroll-snap-align:start;background:var(--paper2);border:1px solid var(--line);
+border-radius:11px;padding:12px 14px;text-decoration:none;color:inherit;transition:.15s}
+.tl-card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(60,45,20,.1);border-color:#c4b7a0}
+.tl-meta{display:flex;justify-content:space-between;align-items:center;font-family:ui-sans-serif,system-ui;
+font-size:10.5px;color:var(--muted);letter-spacing:.03em}
+.tl-kind{color:var(--teal);border:1px solid color-mix(in srgb,var(--teal) 40%,transparent);
+border-radius:999px;padding:1px 7px;font-size:10px}
+.tl-kind.paper{color:var(--violet);border-color:color-mix(in srgb,var(--violet) 40%,transparent)}
+.tl-title{font-weight:700;font-size:14px;line-height:1.38;margin-top:7px;display:-webkit-box;
+-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tl-sub{font-size:11px;color:var(--muted);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.viz{display:grid;grid-template-columns:250px 1fr;gap:30px;align-items:center;margin-top:6px}
+.donut{position:relative;width:240px;max-width:100%}
+.donut svg{width:100%;height:auto;display:block}
+.donut .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+justify-content:center;font-family:ui-sans-serif,system-ui;pointer-events:none}
+.donut .center b{font-size:26px;line-height:1}
+.donut .center span{font-size:10.5px;color:var(--muted);margin-top:3px}
+.legend{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 18px}
+.legend li{display:flex;align-items:center;gap:8px;font-size:12px;font-family:ui-sans-serif,system-ui}
+.legend i{width:9px;height:9px;border-radius:2px;flex:0 0 9px}
+.legend span{flex:1;color:var(--ink2)}
+.legend b{font-weight:600}
+.legend em{font-style:normal;color:var(--muted);font-size:11px;width:38px;text-align:right}
+@media(max-width:760px){.panels{grid-template-columns:1fr}.viz{grid-template-columns:1fr;gap:16px}
+.donut{margin:0 auto}}
 """
 
-def _where(p):
-    venue, year = str(p.get("venue", "")), str(p.get("year", ""))
-    return venue if year and year in venue else f"{venue} {year}".strip()
+PALETTE = ["#b23a26", "#11645c", "#9a6f13", "#5a4a78", "#2c567d", "#a3235c",
+           "#006647", "#a8551f", "#886616", "#7b4b8f", "#4a4a4a", "#8a3b2e"]
 
-latest = "".join(
-    f'<a href="papers/{p["file"]}">{p["title"]}<span>{_where(p)}</span></a>'
-    for p in sorted(PAPERS, key=lambda r: (-int(r.get("year") or 0), r["title"]))[:3])
+def _added(row):
+    return str(row.get("added") or "2026-11-10")
+
+timeline = []
+for b in ROWS:
+    timeline.append({"date": _added(b), "kind": "书", "href": f'books/{b["file"]}',
+                     "title": b["title"], "sub": b["category"]})
+for p in PAPERS:
+    timeline.append({"date": _added(p), "kind": "论文", "href": f'papers/{p["file"]}',
+                     "title": p["title"],
+                     "sub": p.get("venue") or "论文"})
+timeline.sort(key=lambda e: (e["date"], e["title"]), reverse=True)
+
+tl_cards = "".join(
+    f'<a class="tl-card" href="{esc(e["href"], quote=True)}">'
+    f'<div class="tl-meta"><time>{esc(e["date"])}</time>'
+    f'<span class="tl-kind {"paper" if e["kind"] == "论文" else ""}">{e["kind"]}</span></div>'
+    f'<div class="tl-title">{esc(e["title"])}</div>'
+    f'<div class="tl-sub">{esc(e["sub"])}</div></a>'
+    for e in timeline)
+
+cat_counts = Counter(r["category"] for r in ROWS)
+cat_items = sorted(cat_counts.items(), key=lambda kv: (-kv[1], kv[0]))
+total_books = sum(cat_counts.values()) or 1
+colors = {cat: PALETTE[i % len(PALETTE)] for i, (cat, _n) in enumerate(cat_items)}
+
+def arc_path(start, end, r1=88, r2=54, cx=100, cy=100):
+    def pt(r, a):
+        return cx + r * math.cos(a), cy + r * math.sin(a)
+    large = 1 if end - start > math.pi else 0
+    x1, y1 = pt(r1, start); x2, y2 = pt(r1, end)
+    x3, y3 = pt(r2, end);   x4, y4 = pt(r2, start)
+    return (f"M{x1:.2f},{y1:.2f} A{r1},{r1} 0 {large} 1 {x2:.2f},{y2:.2f} "
+            f"L{x3:.2f},{y3:.2f} A{r2},{r2} 0 {large} 0 {x4:.2f},{y4:.2f} Z")
+
+slices, legend, angle = [], [], -math.pi / 2
+for cat, n in cat_items:
+    span = 2 * math.pi * n / total_books
+    gap = min(0.012, span * 0.08)
+    d = arc_path(angle + gap / 2, angle + span - gap / 2)
+    pct = 100 * n / total_books
+    slices.append(f'<path d="{d}" fill="{colors[cat]}"><title>{esc(cat)}: {n} ({pct:.0f}%)</title></path>')
+    legend.append(f'<li><i style="background:{colors[cat]}"></i><span>{esc(cat)}</span>'
+                  f'<b>{n}</b><em>{pct:.0f}%</em></li>')
+    angle += span
+
+donut_html = (
+    '<div class="home-block"><div class="block-head"><h3>书籍分类分布</h3>'
+    f'<span class="hint2">{len(cat_items)} 类 · {total_books} 本</span></div>'
+    '<div class="viz"><div class="donut"><svg viewBox="0 0 200 200" role="img" '
+    'aria-label="书籍分类环形图">' + "".join(slices) +
+    f'</svg><div class="center"><b>{total_books}</b><span>本书 · {len(cat_items)} 类</span></div></div>'
+    '<ul class="legend">' + "".join(legend) + '</ul></div></div>')
+
+timeline_html = (
+    '<div class="home-block"><div class="block-head"><h3>新增时间线</h3>'
+    '<div class="tl-nav"><button type="button" id="tlPrev" aria-label="向前">‹</button>'
+    '<button type="button" id="tlNext" aria-label="向后">›</button></div></div>'
+    f'<div class="tl" id="tl">{tl_cards}</div></div>')
+
+HOME_JS = """
+<script>
+(function(){
+  var tl=document.getElementById('tl');
+  if(!tl) return;
+  var down=false, x0=0, l0=0, moved=false;
+  tl.addEventListener('pointerdown', function(e){
+    down=true; moved=false; x0=e.clientX; l0=tl.scrollLeft; tl.classList.add('dragging');
+    try{ tl.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  tl.addEventListener('pointermove', function(e){
+    if(!down) return;
+    if(Math.abs(e.clientX - x0) > 5) moved = true;
+    tl.scrollLeft = l0 - (e.clientX - x0);
+  });
+  tl.addEventListener('click', function(e){
+    if(moved){ e.preventDefault(); moved=false; }
+  }, true);
+  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){
+    tl.addEventListener(ev, function(){ down=false; tl.classList.remove('dragging'); });
+  });
+  var prev=document.getElementById('tlPrev'), next=document.getElementById('tlNext');
+  if(prev) prev.addEventListener('click', function(){ tl.scrollBy({left:-440, behavior:'smooth'}); });
+  if(next) next.addEventListener('click', function(){ tl.scrollBy({left:440, behavior:'smooth'}); });
+})();
+</script>
+"""
 
 landing = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -507,9 +631,11 @@ landing = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
     <div class="go">打开论文索引 →</div>
   </a>
 </div>
-{('<div class="latest"><h3>最近的论文解读</h3>' + latest + '</div>') if PAPERS else ''}
+{timeline_html}
+{donut_html}
 <footer><span>FastRead · 私人阅读库</span><span><a href="README.md">README</a> · <a href="docs/ADDING-BOOKS.md">新增书籍</a> · <a href="docs/ADDING-PAPERS.md">新增论文</a> · <a href="skill/pdf-book-to-web-tutorial/SKILL.md">Skill</a></span></footer>
 </div></body></html>"""
+landing = landing.replace("</body>", HOME_JS + "</body>", 1)
 (ROOT / "index.html").write_text(landing, encoding="utf-8")
 print(f"wrote README.md, index.html (landing) and books/index.html "
       f"({len(ROWS)} books, {len(PAPERS)} papers)")

@@ -115,9 +115,10 @@ python3 tools/qa_tutorial.py papers/Attention-Is-All-You-Need.html
 }
 ```
 
-然后：
+然后补日期并重建索引：
 
 ```bash
+python3 tools/annotate_added.py
 python3 tools/build_papers_index.py     # 重建 papers/index.html
 python3 tools/build_index.py            # 刷新全站导航（含论文）
 python3 tools/qa_all.py                 # 书 + 论文一起检查

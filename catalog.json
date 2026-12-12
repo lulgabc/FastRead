@@ -6,7 +6,8 @@
     "author": "Julio González-Díaz, Ignacio García-Jurado & M. Gloria Fiestras-Janeiro",
     "pages": 432,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Financial-Mathematics-Tutorial.html",
@@ -15,7 +16,8 @@
     "author": "Giuseppe Campolieti & Roman N. Makarov",
     "pages": 826,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Stochastic-Filtering-Tutorial.html",
@@ -24,7 +26,8 @@
     "author": "Alan Bain & Dan Crisan",
     "pages": 395,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Integer-Programming-Tutorial.html",
@@ -33,7 +36,8 @@
     "author": "Laurence A. Wolsey",
     "pages": 360,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Linear-Convex-Optimization-Tutorial.html",
@@ -42,7 +46,8 @@
     "author": "Michael H. Veatch",
     "pages": 387,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Portfolio-Theory-Arbitrage-Tutorial.html",
@@ -51,7 +56,8 @@
     "author": "Ioannis Karatzas & Constantinos Kardaras",
     "pages": 328,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Probability-and-Computing-Tutorial.html",
@@ -60,7 +66,8 @@
     "author": "Randomization and Probabilistic Techniques in Algorithms and Data Analysis",
     "pages": 490,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Black-Hat-Python-Tutorial.html",
@@ -69,7 +76,8 @@
     "author": "Justin Seitz & Tim Arnold",
     "pages": 217,
     "category": "安全 · 二进制 · 逆向",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Practical-Binary-Analysis-Tutorial.html",
@@ -78,7 +86,8 @@
     "author": "Dennis Andriesse",
     "pages": 460,
     "category": "安全 · 二进制 · 逆向",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Practical-Reverse-Engineering-Tutorial.html",
@@ -87,7 +96,8 @@
     "author": "Bruce Dang, Alexandre Gazet & Elias Bachaalany",
     "pages": 383,
     "category": "安全 · 二进制 · 逆向",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Car-Hackers-Handbook-Tutorial.html",
@@ -96,7 +106,8 @@
     "author": "Craig Smith",
     "pages": 306,
     "category": "安全 · 二进制 · 逆向",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Numerical-Methods-for-Engineers-Tutorial.html",
@@ -105,7 +116,8 @@
     "author": "Steven C. Chapra & Raymond P. Canale",
     "pages": 1006,
     "category": "数值计算 · 工程",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Smirnov-Vol-1-Tutorial.html",
@@ -114,7 +126,8 @@
     "author": "Vladimir I. Smirnov",
     "pages": 551,
     "category": "数学 · 分析与代数",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Smirnov-Vol-2-Tutorial.html",
@@ -123,7 +136,8 @@
     "author": "Vladimir I. Smirnov",
     "pages": 637,
     "category": "数学 · 分析与代数",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Smirnov-Vol-3-1-Tutorial.html",
@@ -132,7 +146,8 @@
     "author": "Vladimir I. Smirnov",
     "pages": 336,
     "category": "数学 · 分析与代数",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Turing-Morphogenesis-Tutorial.html",
@@ -141,7 +156,8 @@
     "author": "P. T. Saunders (ed.)",
     "pages": 159,
     "category": "数学 · 分析与代数",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Concrete-Mathematics-Tutorial.html",
@@ -150,7 +166,8 @@
     "author": "Graham, Knuth & Patashnik",
     "pages": 690,
     "category": "数学 · 分析与代数",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Fourier-Analysis-Tutorial.html",
@@ -159,7 +176,8 @@
     "author": "Loukas Grafakos",
     "pages": 416,
     "category": "数学 · 分析与代数",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Group-Theory-Zee-Tutorial.html",
@@ -168,7 +186,8 @@
     "author": "Anthony Zee",
     "pages": 633,
     "category": "数学 · 分析与代数",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Linear-Algebra-Golan-Tutorial.html",
@@ -177,7 +196,8 @@
     "author": "Jonathan S. Golan",
     "pages": 444,
     "category": "数学 · 分析与代数",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Linear-Algebra-Vision-Robotics-ML-Tutorial.html",
@@ -186,7 +206,8 @@
     "author": "Jean Gallier & Jocelyn Quaintance",
     "pages": 788,
     "category": "数学 · 分析与代数",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Renormalization-Group-Tutorial.html",
@@ -195,7 +216,8 @@
     "author": "David R. Nelson & Grace H. Zhang",
     "pages": 329,
     "category": "数学 · 分析与代数",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Discrete-Morse-Theory-Tutorial.html",
@@ -204,7 +226,8 @@
     "author": "Nicholas A. Scoville",
     "pages": 289,
     "category": "数学 · 物理 · 理论",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Fashion-Faith-Fantasy-Tutorial.html",
@@ -213,7 +236,8 @@
     "author": "Roger Penrose",
     "pages": 518,
     "category": "数学 · 物理 · 理论",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Fly-by-Night-Physics-Tutorial.html",
@@ -222,7 +246,8 @@
     "author": "A. Zee",
     "pages": 455,
     "category": "数学 · 物理 · 理论",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "General-Relativity-Tutorial.html",
@@ -231,7 +256,8 @@
     "author": "Stephen Blundell & Tom Lancaster",
     "pages": 641,
     "category": "数学 · 物理 · 理论",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Modern-Classical-Physics-Tutorial.html",
@@ -240,7 +266,8 @@
     "author": "Roger D. Blandford & Kip S. Thorne",
     "pages": 1552,
     "category": "数学 · 物理 · 理论",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Optimal-Transport-Tutorial.html",
@@ -249,7 +276,8 @@
     "author": "Cédric Villani",
     "pages": 997,
     "category": "数学 · 物理 · 理论",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Symmetry-Shape-Space-Tutorial.html",
@@ -258,7 +286,8 @@
     "author": "L. Christine Kinsey & Teresa E. Moore",
     "pages": 514,
     "category": "数学 · 物理 · 理论",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Thermal-Physics-Tutorial.html",
@@ -267,7 +296,8 @@
     "author": "Daniel V. Schroeder",
     "pages": 432,
     "category": "数学 · 物理 · 理论",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Build-a-Large-Language-Model-Tutorial.html",
@@ -276,7 +306,8 @@
     "author": "Sebastian Raschka",
     "pages": 370,
     "category": "机器学习 · 语言模型",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Deep-Learning-with-PyTorch-Tutorial.html",
@@ -285,7 +316,8 @@
     "author": "Howard Huang et al.",
     "pages": 546,
     "category": "机器学习 · 语言模型",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Deep-Learning-with-Python-Tutorial.html",
@@ -294,7 +326,8 @@
     "author": "François Chollet & Matthew Watson",
     "pages": 650,
     "category": "机器学习 · 语言模型",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Domain-Specific-SLMs-Tutorial.html",
@@ -303,7 +336,8 @@
     "author": "Guglielmo Iozzia",
     "pages": 376,
     "category": "机器学习 · 语言模型",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Grokking-AI-Algorithms-Tutorial.html",
@@ -312,7 +346,8 @@
     "author": "Rishal Hurbans",
     "pages": 594,
     "category": "机器学习 · 语言模型",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Why-Machines-Learn-Tutorial.html",
@@ -321,7 +356,8 @@
     "author": "Anil Ananthaswamy",
     "pages": 433,
     "category": "机器学习 · 语言模型",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Absolute-FreeBSD-Tutorial.html",
@@ -330,7 +366,8 @@
     "author": "Michael W. Lucas",
     "pages": 708,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Designing-Data-Intensive-Applications-Tutorial.html",
@@ -339,7 +376,8 @@
     "author": "Martin Kleppmann & Chris Riccomini",
     "pages": 673,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Linux-LPIC1-Tutorial.html",
@@ -348,7 +386,8 @@
     "author": "Jason Eckert",
     "pages": 786,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Systems-Performance-Tutorial.html",
@@ -357,7 +396,8 @@
     "author": "Brendan Gregg",
     "pages": 929,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Book-of-PF-Tutorial.html",
@@ -366,7 +406,8 @@
     "author": "Peter N. M. Hansteen",
     "pages": 266,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Little-Book-of-Semaphores-Tutorial.html",
@@ -375,7 +416,8 @@
     "author": "Allen B. Downey",
     "pages": 291,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "xv6-Tutorial.html",
@@ -384,7 +426,8 @@
     "author": "Russ Cox, Frans Kaashoek & Robert Morris",
     "pages": 116,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Chicago-Price-Theory-Tutorial.html",
@@ -393,7 +436,8 @@
     "author": "Sonia Jaffe, Robert Minton, Casey Mulligan & Kevin Murphy",
     "pages": 457,
     "category": "经济学",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Human-Action-Tutorial.html",
@@ -402,7 +446,8 @@
     "author": "Ludwig von Mises",
     "pages": 930,
     "category": "经济学",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Border-Seeing-Thinking-Tutorial.html",
@@ -411,7 +456,8 @@
     "author": "Ned Block",
     "pages": 561,
     "category": "认知科学 · 哲学",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Brain-Abstracted-Tutorial.html",
@@ -420,7 +466,8 @@
     "author": "M. Chirimuuta",
     "pages": 377,
     "category": "认知科学 · 哲学",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Turing-Collected-Works-Tutorial.html",
@@ -429,7 +476,8 @@
     "author": "A. M. Turing",
     "pages": 307,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Computable-Structure-Theory-Tutorial.html",
@@ -438,7 +486,8 @@
     "author": "Rod Downey",
     "pages": 553,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Decision-Procedures-Tutorial.html",
@@ -447,7 +496,8 @@
     "author": "Daniel Kroening & Ofer Strichman",
     "pages": 369,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Formal-Methods-Appetizer-Tutorial.html",
@@ -456,7 +506,8 @@
     "author": "Flemming Nielson & Hanne Riis Nielson",
     "pages": 171,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Formal-Reasoning-About-Programs-Tutorial.html",
@@ -465,7 +516,8 @@
     "author": "Adam Chlipala",
     "pages": 160,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Handbook-of-Satisfiability-Tutorial.html",
@@ -474,7 +526,8 @@
     "author": "Armin Biere, Marijn Heule & Hans van Maaren",
     "pages": 1486,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books3"
+    "batch": "Books3",
+    "added": "2026-11-10"
   },
   {
     "file": "Logic-for-Programmers-Tutorial.html",
@@ -483,7 +536,8 @@
     "author": "Hillel Wayne",
     "pages": 150,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Logic-in-Computer-Science-Tutorial.html",
@@ -492,7 +546,8 @@
     "author": "Michael Huth & Mark Ryan",
     "pages": 556,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books"
+    "batch": "Books",
+    "added": "2026-11-10"
   },
   {
     "file": "Model-Checking-Tutorial.html",
@@ -501,7 +556,8 @@
     "author": "Christel Baier & Joost-Pieter Katoen",
     "pages": 994,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books2"
+    "batch": "Books2",
+    "added": "2026-11-10"
   },
   {
     "file": "Invitation-to-Mathematical-Logic-Tutorial.html",
@@ -510,7 +566,8 @@
     "author": "David Marker",
     "pages": 359,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books4"
+    "batch": "Books4",
+    "added": "2026-11-12"
   },
   {
     "file": "Logic-Without-Gaps-or-Gluts-Tutorial.html",
@@ -519,7 +576,8 @@
     "author": "Ben Burgis",
     "pages": 193,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books4"
+    "batch": "Books4",
+    "added": "2026-11-12"
   },
   {
     "file": "Mathematical-Logic-Ebbinghaus-Tutorial.html",
@@ -528,7 +586,8 @@
     "author": "Heinz-Dieter Ebbinghaus, Jörg Flum & Wolfgang Thomas",
     "pages": 305,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books4"
+    "batch": "Books4",
+    "added": "2026-11-12"
   },
   {
     "file": "Computer-Architecture-Quantitative-Tutorial.html",
@@ -537,7 +596,8 @@
     "author": "John L. Hennessy & David A. Patterson",
     "pages": 1563,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books5"
+    "batch": "Books5",
+    "added": "2026-12-05"
   },
   {
     "file": "Digital-Design-RISC-V-Tutorial.html",
@@ -546,7 +606,8 @@
     "author": "Sarah L. Harris & David Money Harris",
     "pages": 733,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books5"
+    "batch": "Books5",
+    "added": "2026-12-05"
   },
   {
     "file": "RISC-V-SoC-Design-Tutorial.html",
@@ -555,7 +616,8 @@
     "author": "David Harris, James Stine, Rose Thompson & Sarah Harris",
     "pages": 1115,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books5"
+    "batch": "Books5",
+    "added": "2026-12-05"
   },
   {
     "file": "Security-Engineering-Tutorial.html",
@@ -564,7 +626,8 @@
     "author": "Ross Anderson",
     "pages": 1212,
     "category": "安全 · 二进制 · 逆向",
-    "batch": "Books5"
+    "batch": "Books5",
+    "added": "2026-12-05"
   },
   {
     "file": "Dream-Machine-Tutorial.html",
@@ -573,7 +636,8 @@
     "author": "M. Mitchell Waldrop",
     "pages": 929,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books5"
+    "batch": "Books5",
+    "added": "2026-12-05"
   },
   {
     "file": "Second-Course-Formal-Languages-Tutorial.html",
@@ -582,7 +646,8 @@
     "author": "Jeffrey Shallit",
     "pages": 254,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books6"
+    "batch": "Books6",
+    "added": "2026-12-10"
   },
   {
     "file": "Design-Patterns-Embedded-C-Tutorial.html",
@@ -591,7 +656,8 @@
     "author": "Bruce Powel Douglass",
     "pages": 471,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books6"
+    "batch": "Books6",
+    "added": "2026-12-10"
   },
   {
     "file": "Inside-the-Black-Box-Tutorial.html",
@@ -600,7 +666,8 @@
     "author": "Rishi K. Narang",
     "pages": 365,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books6"
+    "batch": "Books6",
+    "added": "2026-12-10"
   },
   {
     "file": "Inside-the-Box-Tutorial.html",
@@ -609,7 +676,8 @@
     "author": "Drew Boyd & Jacob Goldenberg",
     "pages": 283,
     "category": "创新 · 思维",
-    "batch": "Books6"
+    "batch": "Books6",
+    "added": "2026-12-10"
   },
   {
     "file": "Logique-Arithmetique-Tutorial.html",
@@ -618,7 +686,8 @@
     "author": "Yvon Gauthier",
     "pages": 216,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books6"
+    "batch": "Books6",
+    "added": "2026-12-10"
   },
   {
     "file": "Real-Time-Embedded-OS-Tutorial.html",
@@ -627,7 +696,8 @@
     "author": "Ivan Cibrario Bertolotti",
     "pages": 478,
     "category": "系统 · 数据 · 网络",
-    "batch": "Books6"
+    "batch": "Books6",
+    "added": "2026-12-10"
   },
   {
     "file": "Theory-of-Computation-Kozen-Tutorial.html",
@@ -636,7 +706,8 @@
     "author": "Dexter C. Kozen",
     "pages": 420,
     "category": "逻辑 · 形式方法 · 理论计算机",
-    "batch": "Books6"
+    "batch": "Books6",
+    "added": "2026-12-10"
   },
   {
     "file": "Analysis-Boolean-Functions-Tutorial.html",
@@ -645,7 +716,8 @@
     "author": "Ryan O’Donnell",
     "pages": 419,
     "category": "数学 · 分析与代数",
-    "batch": "Books7"
+    "batch": "Books7",
+    "added": "2026-12-12"
   },
   {
     "file": "Information-Theory-Coding-Learning-Tutorial.html",
@@ -654,7 +726,8 @@
     "author": "Yury Polyanskiy & Yihong Wu",
     "pages": 620,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books7"
+    "batch": "Books7",
+    "added": "2026-12-12"
   },
   {
     "file": "Information-Theory-Coding-Example-Tutorial.html",
@@ -663,7 +736,8 @@
     "author": "Mark Kelbert & Yuri Suhov",
     "pages": 528,
     "category": "优化 · 金融 · 概率",
-    "batch": "Books7"
+    "batch": "Books7",
+    "added": "2026-12-12"
   },
   {
     "file": "Stanley-Selected-Works-Tutorial.html",
@@ -672,6 +746,7 @@
     "author": "Richard P. Stanley (eds. Hersh, Lam, Pylyavskyy, Reiner)",
     "pages": 842,
     "category": "数学 · 分析与代数",
-    "batch": "Books7"
+    "batch": "Books7",
+    "added": "2026-12-12"
   }
 ]

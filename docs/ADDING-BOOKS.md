@@ -161,10 +161,12 @@ python3 tools/qa_tutorial.py books/Some-Book-Tutorial.html --render
 - 数值计算 · 工程
 - 认知科学 · 哲学
 - 经济学
+- 创新 · 思维
 
-然后：
+然后补添加日期（用于首页时间线）并重建索引：
 
 ```bash
+python3 tools/annotate_added.py   # 从 git 首次提交时间补 added 字段
 python3 tools/build_index.py
 ```
 
