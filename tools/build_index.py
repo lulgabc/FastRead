@@ -502,19 +502,33 @@ display:flex;flex-direction:column;justify-content:space-between}
 .tl-cap time{font-family:ui-sans-serif,system-ui;font-size:10px;color:var(--muted);letter-spacing:.03em}
 .tl-title{font-size:12.5px;font-weight:600;line-height:1.35;margin-top:3px;display:-webkit-box;
 -webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.viz{display:grid;grid-template-columns:250px 1fr;gap:30px;align-items:center;margin-top:6px}
-.donut{position:relative;width:240px;max-width:100%}
-.donut svg{width:100%;height:auto;display:block}
-.donut .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
-justify-content:center;font-family:ui-sans-serif,system-ui;pointer-events:none}
-.donut .center b{font-size:26px;line-height:1}
-.donut .center span{font-size:10.5px;color:var(--muted);margin-top:3px}
-.legend{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 18px}
-.legend li{display:flex;align-items:center;gap:8px;font-size:12px;font-family:ui-sans-serif,system-ui}
-.legend i{width:9px;height:9px;border-radius:2px;flex:0 0 9px}
-.legend span{flex:1;color:var(--ink2)}
-.legend b{font-weight:600}
-.legend em{font-style:normal;color:var(--muted);font-size:11px;width:38px;text-align:right}
+.tree{margin-top:4px;border-left:1px solid var(--line);padding-left:20px}
+.tree-root{font-family:ui-sans-serif,system-ui;font-size:12.5px;color:var(--muted);
+margin:0 0 6px -20px;padding-left:20px;position:relative}
+.tree-root::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;
+border-radius:50%;background:var(--accent)}
+.tree-cat{position:relative;margin:2px 0}
+.tree-cat>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:9px;
+padding:7px 0;font-family:ui-sans-serif,system-ui;font-size:13px;color:var(--ink2)}
+.tree-cat>summary::-webkit-details-marker{display:none}
+.tree-cat>summary::before{content:"";position:absolute;left:-20px;top:19px;width:14px;height:1px;
+background:var(--line)}
+.tree-cat>summary::after{content:"";position:absolute;left:-23px;top:16px;width:6px;height:6px;
+border-radius:50%;background:var(--paper);border:1px solid var(--line2)}
+.tree-cat>summary:hover .cat-name{color:var(--teal)}
+.tree-cat i{width:8px;height:8px;border-radius:2px;flex:0 0 8px}
+.cat-name{font-weight:600}
+.cat-count{font-size:10.5px;color:var(--muted);background:var(--paper3);
+padding:1px 8px;border-radius:999px}
+.tree-books{display:flex;flex-wrap:wrap;gap:12px;padding:8px 0 12px 4px}
+.leaf{width:104px;text-decoration:none;color:inherit;font-size:11.5px;line-height:1.35}
+.leaf img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:5px;display:block;
+background:var(--paper3);box-shadow:0 3px 10px rgba(60,45,20,.14)}
+.leaf span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+margin-top:5px;color:var(--ink2)}
+.leaf:hover span{color:var(--teal)}
+@media(max-width:760px){.leaf{width:88px}.tree{padding-left:14px}.tree-cat>summary::before{left:-14px;width:9px}
+.tree-root{margin-left:-14px;padding-left:14px}}
 @media(max-width:760px){.panels{grid-template-columns:1fr}.viz{grid-template-columns:1fr;gap:16px}
 .donut{margin:0 auto}}
 """
@@ -557,35 +571,34 @@ tl_cards = "".join(tl_card(e) for e in timeline)
 cat_counts = Counter(r["category"] for r in ROWS)
 cat_items = sorted(cat_counts.items(), key=lambda kv: (-kv[1], kv[0]))
 total_books = sum(cat_counts.values()) or 1
-colors = {cat: PALETTE[i % len(PALETTE)] for i, (cat, _n) in enumerate(cat_items)}
+palette = ["#b23a26", "#11645c", "#9a6f13", "#5a4a78", "#2c567d", "#a3235c",
+           "#006647", "#a8551f", "#886616", "#7b4b8f", "#4a4a4a", "#8a3b2e"]
+colors = {cat: palette[i % len(palette)] for i, (cat, _n) in enumerate(cat_items)}
 
-def arc_path(start, end, r1=88, r2=54, cx=100, cy=100):
-    def pt(r, a):
-        return cx + r * math.cos(a), cy + r * math.sin(a)
-    large = 1 if end - start > math.pi else 0
-    x1, y1 = pt(r1, start); x2, y2 = pt(r1, end)
-    x3, y3 = pt(r2, end);   x4, y4 = pt(r2, start)
-    return (f"M{x1:.2f},{y1:.2f} A{r1},{r1} 0 {large} 1 {x2:.2f},{y2:.2f} "
-            f"L{x3:.2f},{y3:.2f} A{r2},{r2} 0 {large} 0 {x4:.2f},{y4:.2f} Z")
-
-slices, legend, angle = [], [], -math.pi / 2
+cat_blocks = []
 for cat, n in cat_items:
-    span = 2 * math.pi * n / total_books
-    gap = min(0.012, span * 0.08)
-    d = arc_path(angle + gap / 2, angle + span - gap / 2)
-    pct = 100 * n / total_books
-    slices.append(f'<path d="{d}" fill="{colors[cat]}"><title>{esc(cat)}: {n} ({pct:.0f}%)</title></path>')
-    legend.append(f'<li><i style="background:{colors[cat]}"></i><span>{esc(cat)}</span>'
-                  f'<b>{n}</b><em>{pct:.0f}%</em></li>')
-    angle += span
+    books = sorted([r for r in ROWS if r["category"] == cat],
+                   key=lambda r: r["title"].lower())
+    leaves = []
+    for b in books:
+        slug = b["file"].removesuffix("-Tutorial.html")
+        leaves.append(
+            f'<a class="leaf" href="books/{esc(b["file"], quote=True)}" '
+            f'title="{esc(b["title"], quote=True)}">'
+            f'<img src="covers/{slug}.jpg" alt="" loading="lazy">'
+            f'<span>{esc(b["title"])}</span></a>')
+    cat_blocks.append(
+        f'<details class="tree-cat" open>'
+        f'<summary><i style="background:{colors[cat]}"></i>'
+        f'<span class="cat-name">{esc(cat)}</span>'
+        f'<span class="cat-count">{n}</span></summary>'
+        f'<div class="tree-books">{"".join(leaves)}</div></details>')
 
-donut_html = (
-    '<div class="home-block"><div class="block-head"><h3>书籍分类分布</h3>'
-    f'<span class="hint2">{len(cat_items)} 类 · {total_books} 本</span></div>'
-    '<div class="viz"><div class="donut"><svg viewBox="0 0 200 200" role="img" '
-    'aria-label="书籍分类环形图">' + "".join(slices) +
-    f'</svg><div class="center"><b>{total_books}</b><span>本书 · {len(cat_items)} 类</span></div></div>'
-    '<ul class="legend">' + "".join(legend) + '</ul></div></div>')
+tree_html = (
+    '<div class="home-block"><div class="block-head"><h3>书籍分类树</h3>'
+    '<span class="hint2">点击类别可折叠</span></div>'
+    f'<div class="tree"><div class="tree-root">书库 <b>{total_books}</b> 本 · '
+    f'{len(cat_items)} 类</div>' + "".join(cat_blocks) + '</div></div>')
 
 timeline_html = (
     '<div class="home-block"><div class="block-head"><h3>新增时间线</h3>'
@@ -648,7 +661,7 @@ landing = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
   </a>
 </div>
 {timeline_html}
-{donut_html}
+{tree_html}
 <footer><span>FastRead · 私人阅读库</span><span><a href="README.md">README</a> · <a href="docs/ADDING-BOOKS.md">新增书籍</a> · <a href="docs/ADDING-PAPERS.md">新增论文</a> · <a href="skill/pdf-book-to-web-tutorial/SKILL.md">Skill</a></span></footer>
 </div></body></html>"""
 landing = landing.replace("</body>", HOME_JS + "</body>", 1)

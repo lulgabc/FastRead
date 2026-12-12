@@ -398,11 +398,11 @@
   {
     "file": "Logic-Without-Gaps-or-Gluts-Tutorial.html",
     "image": "covers/Logic-Without-Gaps-or-Gluts.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/13463638-L.jpg",
+    "source": "generated",
+    "source_url": "",
     "matched": "Logic Without Gaps or Gluts",
     "width": 420,
-    "height": 420
+    "height": 600
   },
   {
     "file": "Logic-for-Programmers-Tutorial.html",
@@ -416,11 +416,11 @@
   {
     "file": "Logic-in-Computer-Science-Tutorial.html",
     "image": "covers/Logic-in-Computer-Science.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/8689118-L.jpg",
+    "source": "generated",
+    "source_url": "",
     "matched": "Logic in Computer Science",
-    "width": 333,
-    "height": 500
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Logique-Arithmetique-Tutorial.html",
@@ -434,11 +434,11 @@
   {
     "file": "Mathematical-Logic-Ebbinghaus-Tutorial.html",
     "image": "covers/Mathematical-Logic-Ebbinghaus.jpg",
-    "source": "Open Library",
-    "source_url": "https://covers.openlibrary.org/b/id/8691981-L.jpg",
-    "matched": "Mathematical logic",
-    "width": 328,
-    "height": 500
+    "source": "generated",
+    "source_url": "",
+    "matched": "Mathematical Logic",
+    "width": 420,
+    "height": 600
   },
   {
     "file": "Model-Checking-Tutorial.html",
